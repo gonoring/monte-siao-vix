@@ -1,0 +1,359 @@
+{{ define "bodyclass" }}pg-disc{{ end }}
+{{ define "main" }}
+{{- $aviso := "Este teste é um instrumento de autoconhecimento, pensado para o convívio nas células. Ele não é avaliação psicológica nem diagnóstico, e o resultado não deve ser usado para fins profissionais, como seleção, contratação, promoção ou aconselhamento clínico. Para uma investigação mais aprofundada da personalidade ou do comportamento, procure um psicólogo ou outro profissional habilitado." }}
+<header class="cab">
+  <h1>Descobrindo seu estilo de personalidade</h1>
+  <p>Estilos de personalidade são a linguagem do comportamento observável.</p>
+</header>
+
+<div class="disc" id="disc" data-dados="{{ "dados/disc.json" | relURL }}">
+
+  <section class="disc-intro" id="d-intro">
+    <h2>Quadro de estilos de personalidade para células</h2>
+    <p id="d-instr"></p>
+    <ul class="disc-legenda" id="d-legenda"></ul>
+    <aside class="disc-aviso" role="note"><strong>Importante</strong><p>{{ $aviso }}</p></aside>
+    <p class="disc-nota">Nesta versão on-line, escolha o número de cada frase com os botões; cada número vale uma vez por pergunta, e a soma é feita automaticamente. As respostas ficam só neste aparelho.</p>
+    <p class="disc-acoes"><button type="button" class="disc-btn" id="d-comecar">Começar</button>
+      <button type="button" class="disc-btn disc-btn-sec" id="d-retomar" hidden>Continuar de onde parei</button></p>
+  </section>
+
+  <section class="disc-teste" id="d-teste" hidden>
+    <div class="disc-progresso" aria-hidden="true"><i id="d-barra"></i></div>
+    <p class="rotulo disc-contador" id="d-contador" aria-live="polite"></p>
+    <h2 id="d-pergunta" tabindex="-1"></h2>
+    <ul class="disc-legenda disc-legenda-curta" id="d-legenda2"></ul>
+    <ol class="disc-opcoes" id="d-opcoes"></ol>
+    <div class="disc-nav">
+      <button type="button" class="disc-btn disc-btn-sec" id="d-voltar">Voltar</button>
+      <button type="button" class="disc-btn" id="d-proxima" disabled>Próxima</button>
+    </div>
+  </section>
+
+  <section class="disc-res" id="d-res" hidden>
+    <p class="rotulo">Qual é o seu estilo?</p>
+    <h2 class="disc-estilo" id="d-estilo" tabindex="-1"></h2>
+    <p class="disc-sub" id="d-sub"></p>
+
+    <div class="disc-graf-caixa">
+      <svg class="disc-graf" id="d-graf" viewBox="0 0 400 330" role="img" aria-labelledby="d-graf-t"><title id="d-graf-t">O seu estilo de personalidade é assim</title></svg>
+      <div class="disc-pdf">
+        <h3>Seu gráfico</h3>
+        <div id="d-grafico-txt"></div>
+        <label class="campo"><span>Nome (opcional, só no PDF)</span><input type="text" id="d-nome" maxlength="60" autocomplete="name"></label>
+        <button type="button" class="disc-btn" id="d-baixar">Baixar o resultado em PDF</button>
+        <p class="disc-nota" id="d-pdf-msg" aria-live="polite"></p>
+        <button type="button" class="disc-btn disc-btn-sec" id="d-refazer">Refazer o teste</button>
+      </div>
+    </div>
+
+    <aside class="disc-aviso" role="note"><strong>Importante</strong><p>{{ $aviso }}</p></aside>
+
+    <div id="d-conteudo"></div>
+  </section>
+
+  <p class="disc-nota disc-sobre" id="d-fonte"></p>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var AVISO = {{ $aviso }};
+  var raiz = document.getElementById("disc");
+  var $ = function (id) { return document.getElementById(id); };
+  var F = ["D", "I", "S", "C"];
+  var COL = { D: "W", I: "X", S: "Y", C: "Z" };
+  var COR = { D: "#d9783f", I: "#c99a00", S: "#5f9e4e", C: "#3f7fbf" };
+  var CHAVE = "disc-respostas-v2";
+  var MEIO = 37.5; /* a "linha do meio" do gráfico da pág. 6, entre 36 e 39 */
+  var DADOS = null, Q = [], R = [], atual = 0, ultimo = null;
+
+  function novo(tag, props, filhos) {
+    var e = document.createElement(tag);
+    if (props) Object.keys(props).forEach(function (k) { e[k] = props[k]; });
+    (filhos || []).forEach(function (f) { if (f != null && f !== "") e.append(f); });
+    return e;
+  }
+  function guardar() { try { localStorage.setItem(CHAVE, JSON.stringify({ r: R, a: atual })); } catch (e) {} }
+  function ler() { try { return JSON.parse(localStorage.getItem(CHAVE) || "null"); } catch (e) { return null; } }
+  function apagar() { try { localStorage.removeItem(CHAVE); } catch (e) {} }
+  function vazio() { return Q.map(function () { return [0, 0, 0, 0]; }); }
+  function completa(r) { return r.slice().sort().join() === "1,2,3,4"; }
+  function marcadas(r) { return r.filter(function (v) { return v > 0; }).length; }
+  function mostrar(qual) { ["d-intro", "d-teste", "d-res"].forEach(function (id) { $(id).hidden = id !== qual; }); }
+
+  /* ---------- Quadro ---------- */
+  function pergunta() {
+    var q = Q[atual], r = R[atual];
+    $("d-contador").textContent = (atual + 1) + " de " + Q.length;
+    $("d-barra").style.width = (atual / Q.length * 100) + "%";
+    $("d-pergunta").textContent = q.t;
+    var ol = $("d-opcoes");
+    ol.textContent = "";
+    q.o.forEach(function (txt, i) {
+      var grupo = novo("div", { className: "disc-notas" });
+      grupo.setAttribute("role", "group");
+      grupo.setAttribute("aria-label", "Nota para: " + txt);
+      [4, 3, 2, 1].forEach(function (n) {
+        var b = novo("button", { type: "button", textContent: String(n) });
+        b.setAttribute("aria-pressed", r[i] === n ? "true" : "false");
+        b.title = DADOS.legenda[4 - n];
+        b.addEventListener("click", function () { escolher(i, n); });
+        grupo.append(b);
+      });
+      ol.append(novo("li", { className: "disc-op" + (r[i] ? " marcada" : "") }, [novo("span", { className: "disc-op-txt", textContent: txt }), grupo]));
+    });
+    $("d-voltar").disabled = atual === 0;
+    $("d-proxima").disabled = !completa(r);
+    $("d-proxima").textContent = atual === Q.length - 1 ? "Ver o resultado" : "Próxima";
+  }
+  function escolher(i, n) {
+    var r = R[atual];
+    if (r[i] === n) r[i] = 0;
+    else { for (var k = 0; k < 4; k++) if (r[k] === n) r[k] = 0; r[i] = n; }
+    if (marcadas(r) === 3) { var falta = [1, 2, 3, 4].filter(function (v) { return r.indexOf(v) < 0; })[0]; r[r.indexOf(0)] = falta; }
+    guardar(); pergunta();
+    var b = $("d-opcoes").children[i].querySelectorAll("button")[4 - n];
+    if (b) b.focus();
+  }
+  function ir(passo) {
+    atual = Math.max(0, Math.min(Q.length - 1, atual + passo));
+    guardar(); pergunta();
+    $("d-pergunta").focus({ preventScroll: true });
+    $("d-teste").scrollIntoView({ block: "start" });
+  }
+
+  /* ---------- Pontuação (págs. 6 e 20) ---------- */
+  function totais() {
+    var t = { D: 0, I: 0, S: 0, C: 0 };
+    R.forEach(function (r) { r.forEach(function (v, i) { t[F[i]] += v; }); });
+    return t;
+  }
+  function ordem(t) { return F.slice().sort(function (a, b) { return t[b] - t[a] || F.indexOf(a) - F.indexOf(b); }); }
+  function acima(t) { return ordem(t).filter(function (f) { return t[f] > MEIO; }); }
+  function combinacao(t) {
+    var o = ordem(t), alto = acima(t), mapa = DADOS.combinacoes;
+    if (t.D === t.I && t.D === t[o[0]] && t.D > MEIO && mapa["D=I"]) return "D=I";
+    if (alto.length === 1) return alto[0];
+    if (alto.length >= 3 && mapa[alto.slice(0, 3).join("")]) return alto.slice(0, 3).join("");
+    return o.slice(0, 2).join("");
+  }
+  function rotuloCod(k) { return k === "D=I" ? "D igual a I" : k.length === 1 ? k + " puro" : k.split("").join("/"); }
+
+  function grafico(t) {
+    var svg = $("d-graf"), ns = "http://www.w3.org/2000/svg";
+    while (svg.lastChild && svg.lastChild.nodeName !== "title") svg.removeChild(svg.lastChild);
+    function el(tag, a, txt) { var e = document.createElementNS(ns, tag); Object.keys(a).forEach(function (k) { e.setAttribute(k, a[k]); }); if (txt != null) e.textContent = txt; svg.append(e); return e; }
+    var x0 = 110, x1 = 390, y0 = 44, y1 = 314, passo = (y1 - y0) / 15;
+    var y = function (v) { return y0 + (60 - v) / 3 * passo; };
+    var x = function (i) { return x0 + (i + .5) * (x1 - x0) / 4; };
+    el("rect", { x: x0, y: y0 - 34, width: x1 - x0, height: y1 - y0 + 44, class: "g-moldura" });
+    for (var v = 60; v >= 15; v -= 3) el("line", { x1: x0, x2: x1, y1: y(v), y2: y(v), class: "g-grade" });
+    F.forEach(function (f, i) {
+      if (i) el("line", { x1: x0 + i * (x1 - x0) / 4, x2: x0 + i * (x1 - x0) / 4, y1: y0 - 34, y2: y1 + 10, class: "g-grade" });
+      el("text", { x: x(i), y: y0 - 12, class: "g-letra", "text-anchor": "middle", fill: COR[f] }, f);
+    });
+    el("line", { x1: 8, x2: x1, y1: y(MEIO), y2: y(MEIO), class: "g-meio" });
+    el("text", { x: 8, y: y(MEIO) - 6, class: "g-eixo" }, "Linha do meio");
+    el("text", { x: 8, y: y(54), class: "g-eixo" }, "Alta intensidade");
+    el("text", { x: 8, y: y(21), class: "g-eixo" }, "Baixa intensidade");
+    el("polyline", { points: F.map(function (f, i) { return x(i) + "," + y(t[f]); }).join(" "), class: "g-linha" });
+    var maior = t[ordem(t)[0]];
+    F.forEach(function (f, i) {
+      if (t[f] === maior) el("circle", { cx: x(i), cy: y(t[f]), r: 12, class: "g-anel" });
+      el("circle", { cx: x(i), cy: y(t[f]), r: 6, fill: COR[f] });
+      el("text", { x: x(i) + 15, y: y(t[f]) + 4, class: "g-valor" }, String(t[f]));
+    });
+  }
+
+  /* ---------- Blocos de texto da apostila ---------- */
+  function secaoEl(s) {
+    var c = novo("div", { className: "disc-sec" });
+    if (s.t) c.append(novo("h4", { textContent: s.t }));
+    if (s.p) [].concat(s.p).forEach(function (p) { c.append(novo("p", { textContent: p })); });
+    if (s.l) c.append(novo("ul", {}, s.l.map(function (i) { return novo("li", { textContent: i }); })));
+    return c;
+  }
+  function blocoEl(b, cor) {
+    var c = novo("article", { className: "disc-cartao" });
+    if (cor) c.style.setProperty("--cor", cor);
+    c.append(novo("header", {}, [
+      novo("p", { className: "rotulo", textContent: "Apostila, pág. " + b.pag }),
+      novo("h3", { textContent: b.titulo }),
+      b.sub ? novo("p", { className: "disc-cartao-sub", textContent: b.sub }) : null,
+      b.selo ? novo("p", { className: "disc-selo", textContent: b.selo }) : null
+    ]));
+    (b.secoes || []).forEach(function (s) { c.append(secaoEl(s)); });
+    return c;
+  }
+  function conteudo(res) {
+    var box = $("d-conteudo"), p = res.principal;
+    box.textContent = "";
+    var ficha = DADOS.fichas[DADOS.combinacoes[res.comb].ficha];
+    box.append(novo("h3", { className: "disc-secao-tit", textContent: "Sua combinação de estilos: " + DADOS.combinacoes[res.comb].nome + " (" + rotuloCod(res.comb) + ")" }));
+    box.append(blocoEl(ficha, COR[res.comb[0]]));
+    box.append(novo("h3", { className: "disc-secao-tit", textContent: "Seu estilo principal, predominante: " + p }));
+    DADOS.estilos[p].forEach(function (b) { box.append(blocoEl(b, COR[p])); });
+    var outros = F.filter(function (f) { return f !== p; });
+    var det = novo("details", { className: "disc-outros" }, [novo("summary", { textContent: "Os outros estilos (" + outros.join(", ") + ")" })]);
+    outros.forEach(function (f) { DADOS.estilos[f].forEach(function (b) { det.append(blocoEl(b, COR[f])); }); });
+    box.append(det);
+  }
+  function resultado() {
+    var t = totais(), alto = acima(t), principal = ordem(t)[0], comb = combinacao(t);
+    $("d-estilo").textContent = alto.join("") + (alto.length === 1 ? " puro" : "");
+    $("d-sub").textContent = F.map(function (f) { return f + " (" + COL[f] + ") " + t[f]; }).join(" · ") + " · total " + (t.D + t.I + t.S + t.C);
+    $("d-grafico-txt").textContent = "";
+    DADOS.grafico.forEach(function (p) { $("d-grafico-txt").append(novo("p", { textContent: p })); });
+    grafico(t);
+    var res = { t: t, alto: alto, principal: principal, comb: comb };
+    conteudo(res);
+    mostrar("d-res");
+    $("d-estilo").focus({ preventScroll: true });
+    raiz.scrollIntoView({ block: "start" });
+    return res;
+  }
+
+  /* ---------- PDF ---------- */
+  var jsPdfPromessa = null;
+  function carregarPdf() {
+    if (window.jspdf) return Promise.resolve();
+    if (jsPdfPromessa) return jsPdfPromessa;
+    jsPdfPromessa = new Promise(function (ok, erro) {
+      var s = document.createElement("script");
+      s.src = "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";
+      s.onload = ok; s.onerror = function () { jsPdfPromessa = null; erro(); };
+      document.head.append(s);
+    });
+    return jsPdfPromessa;
+  }
+  function rgb(h) { return [parseInt(h.slice(1, 3), 16), parseInt(h.slice(3, 5), 16), parseInt(h.slice(5, 7), 16)]; }
+  function gerarPdf(res) {
+    var doc = new window.jspdf.jsPDF({ unit: "mm", format: "a4" });
+    var W = 210, M = 18, L = W - 2 * M, y = 0, TINTA = [44, 52, 88], CINZA = [92, 104, 121], TEXTO = [38, 44, 64];
+    function espaco(h) { if (y + h > 297 - 22) { doc.addPage(); y = M; } }
+    function texto(str, tam, estilo, cor, rec) {
+      doc.setFont("helvetica", estilo || "normal"); doc.setFontSize(tam); doc.setTextColor.apply(doc, cor || TEXTO);
+      var alt = tam * 0.42;
+      doc.splitTextToSize(str, L - (rec || 0)).forEach(function (ln) { espaco(alt); doc.text(ln, M + (rec || 0), y + alt * 0.8); y += alt; });
+    }
+    function secao(s, cor) {
+      espaco(12); y += 2.5;
+      if (s.t) { texto(s.t, 10.5, "bold", cor); y += 0.8; }
+      if (s.p) [].concat(s.p).forEach(function (p) { texto(p, 9.5); y += 1.2; });
+      if (s.l) s.l.forEach(function (i) { var ini = y; texto(i, 9.5, "normal", null, 4.5); doc.setFillColor.apply(doc, cor); doc.circle(M + 1.5, ini + 2.3, 0.65, "F"); });
+    }
+    function bloco(b, cor) {
+      espaco(26); y += 7;
+      texto("Apostila, pág. " + b.pag, 7.5, "normal", CINZA);
+      y += 1;
+      doc.setFillColor.apply(doc, cor); doc.rect(M - 4, y, 1.4, 7, "F");
+      texto(b.titulo, 13.5, "bold", TINTA);
+      if (b.sub) { y += 0.5; texto(b.sub, 9.5, "italic", CINZA); }
+      if (b.selo) texto(b.selo, 9.5, "bold", cor);
+      (b.secoes || []).forEach(function (s) { secao(s, cor); });
+    }
+    function titulo(str) { espaco(20); y += 9; doc.setDrawColor.apply(doc, TINTA); doc.setLineWidth(0.5); doc.line(M, y, W - M, y); y += 2; texto(str, 15, "bold", TINTA); }
+
+    var nome = $("d-nome").value.trim();
+    var hoje = new Date().toLocaleDateString("pt-BR", { day: "numeric", month: "long", year: "numeric" });
+    doc.setFillColor(46, 63, 107); doc.rect(0, 0, W, 40, "F");
+    doc.setTextColor(255, 255, 255); doc.setFont("helvetica", "bold"); doc.setFontSize(18);
+    doc.text("Descobrindo seu estilo de personalidade", M, 19);
+    doc.setFont("helvetica", "normal"); doc.setFontSize(10);
+    doc.text((nome ? nome + "  ·  " : "") + hoje, M, 29);
+    y = 54;
+    texto("Qual é o seu estilo?  " + res.alto.join("") + (res.alto.length === 1 ? " puro" : ""), 16, "bold", TINTA);
+    y += 3;
+
+    /* gráfico da pág. 6 */
+    var gx0 = M + 30, gw = 96, gh = 66, gy0 = y + 8, cx = function (i) { return gx0 + (i + .5) * gw / 4; }, cy = function (v) { return gy0 + (60 - v) / 45 * gh; };
+    doc.setDrawColor(180, 190, 200); doc.setLineWidth(0.2);
+    for (var v = 60; v >= 15; v -= 3) { doc.line(gx0, cy(v), gx0 + gw, cy(v)); }
+    for (var i = 0; i <= 4; i++) doc.line(gx0 + i * gw / 4, gy0 - 6, gx0 + i * gw / 4, gy0 + gh);
+    doc.setFont("helvetica", "normal"); doc.setFontSize(7); doc.setTextColor.apply(doc, CINZA);
+    [60, 51, 39, 36, 27, 15].forEach(function (v) { doc.text(String(v), gx0 - 2, cy(v) + 1, { align: "right" }); });
+    doc.text("Alta intensidade", M - 4, cy(52)); doc.text("Linha do meio", M - 4, cy(MEIO) - 1.2); doc.text("Baixa intensidade", M - 4, cy(22));
+    doc.setDrawColor.apply(doc, TINTA); doc.setLineWidth(0.6); doc.line(M - 4, cy(MEIO), gx0 + gw, cy(MEIO));
+    doc.setLineWidth(0.5);
+    F.forEach(function (f, i) { if (i) doc.line(cx(i - 1), cy(res.t[F[i - 1]]), cx(i), cy(res.t[f])); });
+    var maior = res.t[res.principal];
+    F.forEach(function (f, i) {
+      doc.setFont("helvetica", "bold"); doc.setFontSize(11); doc.setTextColor.apply(doc, rgb(COR[f])); doc.text(f, cx(i), gy0 - 1.5, { align: "center" });
+      doc.setFillColor.apply(doc, rgb(COR[f])); doc.circle(cx(i), cy(res.t[f]), 1.6, "F");
+      if (res.t[f] === maior) { doc.setDrawColor.apply(doc, TINTA); doc.circle(cx(i), cy(res.t[f]), 3.2, "S"); }
+      doc.setFont("helvetica", "normal"); doc.setFontSize(8); doc.setTextColor.apply(doc, TINTA); doc.text(String(res.t[f]), cx(i) + 4, cy(res.t[f]) + 1);
+    });
+    var tx = gx0 + gw + 8, ty = gy0;
+    doc.setFont("helvetica", "normal"); doc.setFontSize(9); doc.setTextColor.apply(doc, TEXTO);
+    F.forEach(function (f) { doc.text(f + " (coluna " + COL[f] + "): " + res.t[f], tx, ty); ty += 5.5; });
+    doc.text("Total: " + (res.t.D + res.t.I + res.t.S + res.t.C), tx, ty);
+    y = gy0 + gh + 6;
+    texto("Seu gráfico", 10.5, "bold", TINTA); y += 0.8;
+    DADOS.grafico.forEach(function (p) { texto(p, 9.5); y += 1.2; });
+
+    /* aviso do site (não é texto da apostila) */
+    y += 4;
+    doc.setFont("helvetica", "normal"); doc.setFontSize(9);
+    var avLinhas = doc.splitTextToSize(AVISO, L - 10), avAlt = 9 + avLinhas.length * 3.8;
+    espaco(avAlt);
+    doc.setFillColor(243, 240, 232); doc.rect(M, y, L, avAlt, "F");
+    doc.setFillColor(201, 154, 0); doc.rect(M, y, 1.4, avAlt, "F");
+    y += 2;
+    texto("Importante", 9.5, "bold", TINTA, 5);
+    doc.setFont("helvetica", "normal"); doc.setFontSize(9); doc.setTextColor.apply(doc, TEXTO);
+    avLinhas.forEach(function (ln) { doc.text(ln, M + 5, y + 3); y += 3.8; });
+    y += 3;
+
+    var info = DADOS.combinacoes[res.comb];
+    titulo("Sua combinação de estilos: " + info.nome + " (" + rotuloCod(res.comb) + ")");
+    bloco(DADOS.fichas[info.ficha], rgb(COR[res.comb[0]]));
+    titulo("Seu estilo principal, predominante: " + res.principal);
+    DADOS.estilos[res.principal].forEach(function (b) { bloco(b, rgb(COR[res.principal])); });
+
+    var n = doc.getNumberOfPages();
+    for (var p = 1; p <= n; p++) {
+      doc.setPage(p); doc.setFont("helvetica", "normal"); doc.setFontSize(7.5); doc.setTextColor.apply(doc, CINZA);
+      doc.text(DADOS.fonte, M, 289, { maxWidth: L - 20 });
+      doc.text(p + "/" + n, W - M, 289, { align: "right" });
+    }
+    doc.save("Estilo de personalidade" + (nome ? " - " + nome : "") + ".pdf");
+  }
+
+  /* ---------- Início ---------- */
+  function iniciar(d) {
+    DADOS = d; Q = d.perguntas;
+    $("d-instr").textContent = d.instrucoes;
+    $("d-fonte").textContent = d.fonte;
+    [$("d-legenda"), $("d-legenda2")].forEach(function (ul) { d.legenda.forEach(function (l) { ul.append(novo("li", { textContent: l })); }); });
+    var salvo = ler();
+    R = salvo && salvo.r && salvo.r.length === Q.length ? salvo.r : vazio();
+    atual = salvo && typeof salvo.a === "number" ? Math.min(salvo.a, Q.length - 1) : 0;
+    var algo = R.some(function (r) { return marcadas(r) > 0; });
+    if (algo && R.every(completa)) ultimo = resultado();
+    else if (algo) { $("d-retomar").hidden = false; $("d-comecar").textContent = "Começar de novo"; }
+
+    $("d-comecar").addEventListener("click", function () { R = vazio(); atual = 0; guardar(); mostrar("d-teste"); pergunta(); $("d-pergunta").focus(); });
+    $("d-retomar").addEventListener("click", function () { mostrar("d-teste"); pergunta(); $("d-pergunta").focus(); });
+    $("d-voltar").addEventListener("click", function () { ir(-1); });
+    $("d-proxima").addEventListener("click", function () {
+      if (atual < Q.length - 1) return ir(1);
+      var falta = R.findIndex(function (r) { return !completa(r); });
+      if (falta >= 0) { atual = falta; pergunta(); return; }
+      ultimo = resultado();
+    });
+    $("d-refazer").addEventListener("click", function () { apagar(); R = vazio(); atual = 0; mostrar("d-intro"); $("d-retomar").hidden = true; $("d-comecar").textContent = "Começar"; raiz.scrollIntoView({ block: "start" }); });
+    $("d-baixar").addEventListener("click", function () {
+      var msg = $("d-pdf-msg"), b = $("d-baixar");
+      b.disabled = true; msg.textContent = "Preparando o PDF…";
+      carregarPdf().then(function () { gerarPdf(ultimo); msg.textContent = "PDF gerado. Confira a pasta de downloads."; })
+        .catch(function () { msg.textContent = "Não foi possível preparar o PDF agora. Verifique a conexão e tente de novo."; })
+        .then(function () { b.disabled = false; });
+    });
+  }
+  fetch(raiz.dataset.dados).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(iniciar)
+    .catch(function () { $("d-intro").textContent = "Não foi possível carregar o teste agora. Recarregue a página para tentar de novo."; });
+})();
+</script>
+{{ end }}

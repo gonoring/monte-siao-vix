@@ -4,6 +4,10 @@
   function guardar(k, v) { try { localStorage.setItem(k, v); } catch (e) {} }
   function norm(s) { return (s || "").normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); }
 
+  // Menu: no celular, mostra o item da página atual
+  var nav = document.querySelector(".nav"), ativo = nav && nav.querySelector("a[aria-current]");
+  if (ativo && nav.scrollWidth > nav.clientWidth) nav.scrollLeft = ativo.offsetLeft - nav.offsetLeft;
+
   // Tema claro/escuro
   var botaoTema = document.getElementById("tema-btn");
   if (botaoTema) {

@@ -1,0 +1,2278 @@
+{
+ "fonte": "Fonte: \"As Chaves para Relacionamentos Saudáveis: um manual para edificação dos relacionamentos nas células\", Ministério Igreja em Células.",
+ "instrucoes": "Orientações: Leia a página da esquerda para a direita. Em ordem decrescente, classifique as citações em cada uma das 15 categorias que melhor descrever seu comportamento de maneira geral. Coloque 4 para a declaração que descreve você na maioria das vezes, 3 para a declaração que muitas vezes descreve você, 2 para a declaração que ocasionalmente descreve você e 1 para a declaração que raramente descreve você. Escreva o número na coluna com o símbolo # . Quando você completar todo o quadro, some todas as suas marcações verticalmente e coloque o total nas caixas abaixo marcadas com W, X, Y e Z.",
+ "legenda": [
+  "4= maioria das vezes",
+  "3= muitas vezes",
+  "2= ocasionalmente",
+  "1= raramente"
+ ],
+ "perguntas": [
+  {
+   "t": "Minha personalidade é mais...",
+   "o": [
+    "de chefe e direta",
+    "extrovertida e expressiva",
+    "pacata e informal",
+    "de bom senso e precisa"
+   ]
+  },
+  {
+   "t": "Eu prefiro um ambiente em que estou cercado por...",
+   "o": [
+    "realização pessoal, recompensa e indicadores de alvos",
+    "fotografias, cartas e minhas \"coisas\"",
+    "lembranças e conforto",
+    "ordem, funcionalidade e organização."
+   ]
+  },
+  {
+   "t": "Meu estilo pessoal tende a ser...",
+   "o": [
+    "orientado para resultados",
+    "orientado para pessoas",
+    "orientado para equipe/processos",
+    "orientado para detalhes"
+   ]
+  },
+  {
+   "t": "Minha maneira de responder a outros é...",
+   "o": [
+    "direta ao assunto",
+    "amigável e prestativa",
+    "equilibrada e controlada",
+    "fria e objetiva"
+   ]
+  },
+  {
+   "t": "Quando ouço os outros, eu...",
+   "o": [
+    "fico impaciente muitas vezes",
+    "minha mente começa a divagar",
+    "quero ouvir com atenção",
+    "sou seletivo e focalizo os fatos."
+   ]
+  },
+  {
+   "t": "Eu gosto de falar com outros...",
+   "o": [
+    "sobre minhas realizações",
+    "sobre mim mesmo e outras pessoas",
+    "sobre minha família e amigos",
+    "sobre coisas, informações ou organização"
+   ]
+  },
+  {
+   "t": "Nos relacionamentos, minha tendência é...",
+   "o": [
+    "dirigir outros",
+    "influenciar outros",
+    "aceitar outros",
+    "avaliar outros"
+   ]
+  },
+  {
+   "t": "Quando tomo decisões, eu tenho inclinação para...",
+   "o": [
+    "ser rápido ou usar as reações impulsivas",
+    "fazer o que eu sinto",
+    "estudar a situação e ser cauteloso",
+    "coletar informações e ser objetivo"
+   ]
+  },
+  {
+   "t": "Em relação ao uso do meu tempo, eu acho que...",
+   "o": [
+    "estou sempre pressionado pelo tempo",
+    "eu tendo a pensar no custo do tempo",
+    "eu respeito o tempo, mas não sou facilmente pressionado",
+    "eu valorizo e administro bem meu tempo"
+   ]
+  },
+  {
+   "t": "O ritmo com que eu vivo é...",
+   "o": [
+    "veloz",
+    "entusiástico",
+    "equilibrado",
+    "controlado"
+   ]
+  },
+  {
+   "t": "Meu tom normal de voz é...",
+   "o": [
+    "emotivo, direto e dinâmico",
+    "emotivo e entusiasmado",
+    "de baixa emoção e baixa excitação",
+    "sem emoção e reservado"
+   ]
+  },
+  {
+   "t": "Meus gestos geralmente são...",
+   "o": [
+    "fortes e rápidos",
+    "abertos e amigáveis",
+    "comedidos",
+    "restritos e intencionais"
+   ]
+  },
+  {
+   "t": "Minha maneira preferida de vestir-me é...",
+   "o": [
+    "formal",
+    "casual",
+    "conforme o lugar",
+    "conservadora"
+   ]
+  },
+  {
+   "t": "Minhas atitudes em geral podem ser descritas como...",
+   "o": [
+    "autoritárias",
+    "elegantes, simpáticas e extrovertidas",
+    "tolerantes ou abertas",
+    "observadoras ou reservadas"
+   ]
+  },
+  {
+   "t": "Minhas conversas giram em torno de...",
+   "o": [
+    "ir ao \"X\" da questão",
+    "histórias sobre mim mesmo e outros",
+    "\"como fazer\" e/ou relacionamentos",
+    "fatos, informações e dados"
+   ]
+  }
+ ],
+ "grafico": [
+  "O gráfico DISC é uma ferramenta maravilhosa para ajudar você a visualizar seu estilo de personalidade. Você pode ver a intensidade de cada um dos quatro estilos. Você deve dar maior importância aos pontos acima da linha média. Estes são os pontos fortes do seu comportamento. O restante desse manual focaliza nas qualidades e características de cada um dos quatro estilos principais.",
+  "O comportamento da maioria da população é uma combinação de dois ou mais estilos acima da linha média. Se você tem apenas um ponto acima da linha média, você tem um estilo de comportamento puro. Dê uma olhada no seu ponto mais alto (o circulado) e como ele está em relação aos outros três pontos no gráfico. Você é um DC, SIC, IDS, CS, IS ou um puro C?"
+ ],
+ "combinacoes": {
+  "D": {
+   "nome": "Visionário",
+   "ficha": "Visionário/ fundador/ aquele que desenvolve"
+  },
+  "D=I": {
+   "nome": "Inspirador",
+   "ficha": "Inspirador/influenciador/ implementador"
+  },
+  "DS": {
+   "nome": "Conquistador",
+   "ficha": "Conquistador/ executor/ aquele que persevera"
+  },
+  "DI": {
+   "nome": "Realizador",
+   "ficha": "Realizador/ aquele que faz / orientado por resultados"
+  },
+  "DC": {
+   "nome": "Criativo",
+   "ficha": "Criativo/ administrador"
+  },
+  "DCS": {
+   "nome": "Criativo",
+   "ficha": "Criativo/ administrador"
+  },
+  "I": {
+   "nome": "Persuasivo",
+   "ficha": "Persuasivo/convencedor"
+  },
+  "ID": {
+   "nome": "Incentivador",
+   "ficha": "Incentivador/ comunicador/ aquele que persuade"
+  },
+  "ISC": {
+   "nome": "Realista",
+   "ficha": "Realista/ prático/ aquele que é estável"
+  },
+  "ICS": {
+   "nome": "Realista",
+   "ficha": "Realista/ prático/ aquele que é estável"
+  },
+  "IS": {
+   "nome": "Conselheiro",
+   "ficha": "Conselheiro/ consultor/ aquele que é misericordioso"
+  },
+  "IC": {
+   "nome": "Promotor",
+   "ficha": "Promotor/ professor"
+  },
+  "S": {
+   "nome": "Especialista",
+   "ficha": "Especialista/ técnico/ aquele que é constante"
+  },
+  "SI": {
+   "nome": "Conselheiro",
+   "ficha": "Conselheiro/ consultor/ aquele que é misericordioso"
+  },
+  "SD": {
+   "nome": "Conquistador",
+   "ficha": "Conquistador/ executor/ aquele que persevera"
+  },
+  "SCI": {
+   "nome": "Defensor",
+   "ficha": "Defensor/ pacificador/ o agente"
+  },
+  "SIC": {
+   "nome": "Defensor",
+   "ficha": "Defensor/ pacificador/ o agente"
+  },
+  "SDC": {
+   "nome": "Questionador",
+   "ficha": "Questionador/ investigador/ aquele que é coerente"
+  },
+  "SCD": {
+   "nome": "Questionador",
+   "ficha": "Questionador/ investigador/ aquele que é coerente"
+  },
+  "SC": {
+   "nome": "Perfeccionista",
+   "ficha": "Perfeccionista/ tradicionalista/ formal"
+  },
+  "C": {
+   "nome": "Pensador objetivo",
+   "ficha": "Pensador objetivo/ analítico/ aquele que é objetivo"
+  },
+  "CD": {
+   "nome": "Criativo",
+   "ficha": "Criativo/ administrador"
+  },
+  "CIS": {
+   "nome": "Realista",
+   "ficha": "Realista/ prático/ aquele que é estável"
+  },
+  "CSI": {
+   "nome": "Realista",
+   "ficha": "Realista/ prático/ aquele que é estável"
+  },
+  "CI": {
+   "nome": "Promotor",
+   "ficha": "Promotor/ professor"
+  },
+  "CS": {
+   "nome": "Perfeccionista",
+   "ficha": "Perfeccionista/ tradicionalista/ formal"
+  }
+ },
+ "fichas": {
+  "Conselheiro/ consultor/ aquele que é misericordioso": {
+   "titulo": "Conselheiro/ consultor/ aquele que é misericordioso",
+   "pag": 22,
+   "sub": "Abigail, Barnabé (1 Samuel 25; Atos 4.36-37, 9.26-27)",
+   "selo": "I/S ou S/I",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Simpático, compreensivo"
+    },
+    {
+     "t": "ALVO",
+     "p": "Manter relacionamentos"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Pela aceitação positiva; procura o melhor nas pessoas"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OUTROS",
+     "p": "Por meio de relacionamentos pessoais"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Estável, seguro, bom ouvinte, paciente, faz muitas amizades"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Aproximação indireta; tolerância"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Torna-se flexível; guarda ressentimentos"
+    },
+    {
+     "t": "MEDO",
+     "p": "Rejeição, ser acusado de causar dano ou injustiça"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Definir prazos realistas, tomar a iniciativa, desenvolver um senso de urgência"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os conselheiros causam boa impressão nas pessoas por sua sensibilidade, generosidade, empatia e compreensão. Eles têm uma postura definida na maioria das situações. Muitas pessoas virão a eles, pois são vistos como bons ouvintes. Eles não vão forçar suas idéias sobre os outros; pois são indiretos em relação a métodos. Normalmente eles vêem a crítica como uma afronta pessoal ao seu trabalho. Eles podem ser tolerantes e pacientes demais com pessoas que não produzem. Os conselheiros preferem lidar com pessoas em um ambiente íntimo e pessoal e em uma situação de baixa pressão. Seus líderes devem perceber que esses indivíduos podem usar muito tempo para realizar projetos. Eles precisam de atenção pessoal e reconhecimento por tarefas bem executadas."
+     ]
+    },
+    {
+     "t": "BARNABÉ",
+     "p": "Em virtude de sua natureza amável e compreensiva, os apóstolos deram ao levita José o nome de Barnabé, que é o nome grego para \"filho do encorajamento\"."
+    },
+    {
+     "t": "ABIGAIL",
+     "p": "Ela mostrou sua tolerância e habilidade em se aproximar de pessoas quando convenceu Davi a não matar seu marido maldoso."
+    }
+   ]
+  },
+  "Defensor/ pacificador/ o agente": {
+   "titulo": "Defensor/ pacificador/ o agente",
+   "pag": 22,
+   "sub": "Abraão, Ana (Gênesis 21, 24; 1 Samuel 1,2)",
+   "selo": "S/C/I ou S/I/C",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Aceita afeição, rejeita agressão"
+    },
+    {
+     "t": "ALVO",
+     "p": "Aceitação por parte de outras pessoas"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Pela lealdade, tolerância, inclusão"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Ao oferecer compreensão e amizade"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Apoio, empatia, orientado para servir"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Bondade"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Torna-se persuasivo por meio de relacionamentos-chave ou informações"
+    },
+    {
+     "t": "MEDO",
+     "p": "Dissenções e conflitos"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Fortalecer auto-reconhecimento, firmeza e auto-afirmação"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os defensores podem ser muito orientados para detalhes. Eles são seguros, pessoas sociáveis que se esforçam para desenvolver relacionamentos positivos no trabalho e em casa. Eles tendem para o individualismo e independência. É difícil mudar sua cabeça quando têm um pensamento formado. Gostam de pessoas e tendem a ser apoio para pessoas oprimidas. Podem tomar posições opostas em desentendimentos e sentir-se frustrados se as coisas não saem da maneira que eles querem. Os defensores têm de ser aceitos como parte da equipe e gostam de pessoas que gostem deles. As decisões são difíceis de serem tomadas a não ser que os parâmetros de autoridade estejam claramente definidos. Tendem a ser moderados, profundos e dignos de confiança."
+     ]
+    },
+    {
+     "t": "ABRAÃO",
+     "p": "Ele criou um ambiente de apoio quando seu servo mostrou incerteza para encontrar uma esposa para Isaque. Para evitar conflitos, ele disse que sua esposa (Sara) era sua irmã. Ele também evitou conflitos quando concordou com a exigência de Sara em mandar embora Agar. Abraão mostrou sua lealdade quando ofereceu seu filho Isaque para Deus."
+    },
+    {
+     "t": "ANA",
+     "p": "Ela demonstrou um estresse interno até aprender a compartilhar seus problemas com Deus. Ela mostrou sua confiança e dedicação quando entregou Samuel para servir a Deus por toda sua vida."
+    }
+   ]
+  },
+  "Promotor/ professor": {
+   "titulo": "Promotor/ professor",
+   "pag": 23,
+   "sub": "Davi e Miriam (1 Samuel 16,18,21; Êxodo 15:20-21)",
+   "selo": "I/C ou C/I",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Deseja ver o lado bom dos outros, aceitação"
+    },
+    {
+     "t": "ALVO",
+     "p": "Aprovação, popularidade"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por habilidades verbais e entusiasmo; habilidade para motivar outros"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Por elogio e reconhecimento comparativo"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Acalma tensões, promove pessoas e projetos"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Elogio e autoridade"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Torna-se agitado, crítico e impaciente"
+    },
+    {
+     "t": "MEDO",
+     "p": "Perder o reconhecimento social"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Melhorar o controle do tempo, objetividade e emoções"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os promotores I/C são extrovertidos, gostam de estar em grupos e são muito sociáveis com estranhos. Desenvolvem amizades facilmente e se controlam para não se oporem a outros intencionalmente. Estão dispostos a realizar projetos de outros tão bem como os seus. Podem depreciar as habilidades dos outros e têm dificuldade de planejar e controlar o tempo. Buscam liberdade de controle. Admiram pessoas com perspicácia. Os promotores C/I agem segundo um método mais analítico. Enfatizam sistemas e informações, mas ainda preferem completar seus projetos por meio de pessoas."
+     ]
+    },
+    {
+     "t": "DAVI",
+     "p": "Ele tinha a habilidade de inspirar pessoas. Por exemplo, ele pediu a ajuda de seus seguidores para obter o prepúcio de 200 filisteus para poder casar-se com Mical. Ele tinha uma percepção criativa para música e teatro. Davi era suscetível à tentação, como ficou evidente quando ele dormiu com Bateseba. Entretanto, ele também mostrou sua sensibilidade quando demonstrou sua fraqueza ao Senhor no Salmo 32."
+    },
+    {
+     "t": "MIRIAM",
+     "p": "Ela mostrou uma criatividade distinta e uma personalidade musical e criativa."
+    }
+   ]
+  },
+  "Conquistador/ executor/ aquele que persevera": {
+   "titulo": "Conquistador/ executor/ aquele que persevera",
+   "pag": 23,
+   "sub": "Neemias, Marta (Neemias 2,3; Lucas 10.38-42)",
+   "selo": "D/S ou S/D",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Aplicado, imparcial, mostra suas frustrações"
+    },
+    {
+     "t": "ALVO",
+     "p": "Realização pessoal, às vezes à custa do grupo"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por meio de resultados comprovados"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Pela determinação e prestação de contas"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Compreensão, objetividade, profundidade"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Confiança em si mesmo e no sistema"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Teimosia, frustração, não demonstrar seus sentimentos"
+    },
+    {
+     "t": "MEDO",
+     "p": "Aqueles que têm padrões de trabalho diferentes ou inferiores"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Melhorar a flexibilidade e compromisso, desenvolver claramente as tarefas prioritárias, mostrar entusiasmo"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os conquistadores são pessoas objetivas e analíticas. São motivados internamente por alvos pessoais e são orientados por tarefas. Em virtude de sua determinação obstinada, eles têm sucesso em muitas coisas; sua segurança e perseverança contribuem para seu sucesso. Inabaláveis depois de começar um projeto, eles lutam arduamente por seus objetivos. Independentes e questionadores no seu método, são profundos e chegam ao fim de seus objetivos. Os executores são pessoas práticas que se avaliam a si mesmas e aos outros por resultados. Sob pressão desses resultados, eles podem ser insensíveis e não demonstrar sentimentos."
+     ]
+    },
+    {
+     "t": "NEEMIAS",
+     "p": "Comprometeu-se consigo mesmo a reconstruir os muros de Jerusalém e a reestabelecer a Lei. Ele demonstrou profunda habilidade organizacional. Ele provou sua segurança e resolveu pela fé reconstruir os muros em 52 dias, mesmo diante de uma intensa pressão. Ele também levou as pessoas a prestarem contas depois de perceber o desinteresse delas em seguir a aliança com Deus."
+    },
+    {
+     "t": "MARTA",
+     "p": "Mostrou sua diligência por meio da preocupação em servir uma refeição a Jesus. Porque sua tendência era avaliar os outros por meio de resultados, ela criticou Maria por não tê-la ajudado."
+    }
+   ]
+  },
+  "Realizador/ aquele que faz / orientado por resultados": {
+   "titulo": "Realizador/ aquele que faz / orientado por resultados",
+   "pag": 24,
+   "sub": "Josué, Sara (Josué 1; Gênesis 16; 1 Pedro 3.6)",
+   "selo": "D/I",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Ego forte; irritável e independente"
+    },
+    {
+     "t": "ALVO",
+     "p": "Domínio e independência"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Pela capacidade de completar uma tarefa rapidamente"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Pela força de seu caráter, persistência"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Determinação; empenho para transpor obstáculos"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Falta de paciência; competição"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Analítico, agressivo, lógico"
+    },
+    {
+     "t": "MEDO",
+     "p": "Lentidão ou ser visto como muito jovem e inexperiente"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Desenvolver a paciência, interesse por pessoas, humildade"
+    },
+    {
+     "t": "",
+     "p": [
+      "Cheios de força e diretos, os realizadores tendem a ser fortemente individualistas. Eles são visionários, progressistas e comprometidos em alcançar seus alvos. Eles são curiosos e têm uma grande esfera de interesses. São lógicos, incisivos e críticos na solução de problemas. Muitas vezes eles aparecerão com coisas imaginativas e não-usuais. Têm boas qualidades de liderança, mas, sob pressão, podem parecer frios e rudes. Estabelecem padrões elevados para si mesmos e podem ser críticos quando esses padrões não são alcançados. Buscam autoridade e desafios específicos. Os realizadores têm um forte impacto sobre pessoas e motivam outros a alcançarem seus objetivos."
+     ]
+    },
+    {
+     "t": "JOSUÉ",
+     "p": "Sua perseverança em meio à oposição levou os hebreus à vitória. Ele dirigiu o povo por meio de sua forte liderança natural, também com a humildade que aprendeu com Moisés."
+    },
+    {
+     "t": "SARA",
+     "p": "Ela tinha uma personalidade forte, por isso a sua falta de paciência era evidente em suas tentativas de obter êxito diante de Agar."
+    }
+   ]
+  },
+  "Persuasivo/convencedor": {
+   "titulo": "Persuasivo/convencedor",
+   "pag": 24,
+   "sub": "Arão, Saul (Êxodo 4.14-17; 32.1-6; 1 Samuel 15)",
+   "selo": "I puro",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Extrovertido, verdadeiro, aceita os outros"
+    },
+    {
+     "t": "ALVO",
+     "p": "Aprovação social, prestígio"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por suas habilidades verbais"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Por persuasão verbal, elogio e favores"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Otimista, capaz de promover projetos, confiante, realiza projetos por meio de pessoas"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Otimismo e bajulação"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Expressa seus sentimentos, pode tornar-se relaxado e desorganizado"
+    },
+    {
+     "t": "MEDO",
+     "p": "Perder a aprovação social e conflitos"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Melhorar o uso do tempo; levar projetos até o fim; controlar as emoções"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os persuasivos são entusiastas e otimistas, realizando seus objetivos por meio de pessoas. São bem articulados na sua habilidade de comunicação. Quando existe pressão, os persuasivos podem se tornar relaxados e desorganizados, mas vão parecer que estão bem quando querem agradar. Eles precisam de reconhecimento social e temem a perda de aceitação. Fazem amigos facilmente e buscam ambientes favoráveis para agir. Podem distorcer as habilidades dos outros e podem parecer inconsistentes e inconstantes. Os persuasivos talvez precisem melhorar o uso do tempo e optar por um estilo de administração participativo."
+     ]
+    },
+    {
+     "t": "ARÃO",
+     "p": "Foi escolhido para representar Moisés e os israelitas por causa da capacidade de comunicação. O seu medo de rejeição permitiu que a nação adorasse um ídolo na ausência de Moisés. Teve, no entanto, a sensibilidade para se arrepender."
+    },
+    {
+     "t": "REI SAUL",
+     "p": "Por dar muito valor à aprovação social, às vezes foi incapaz de resistir a pressões sociais."
+    }
+   ]
+  },
+  "Criativo/ administrador": {
+   "titulo": "Criativo/ administrador",
+   "pag": 25,
+   "sub": "Paulo, Mical (Gálatas 2; Atos 15; 2 Samuel 6.14-23)",
+   "selo": "D/C, C/D ou C/D/S",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Reprimido, aceita agressão"
+    },
+    {
+     "t": "ALVO",
+     "p": "Domínio, descobrindo soluções únicas"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por padrões ou idéias progressivas pré-estabelecidas"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Pela competição, estabelecendo um local para desenvolver sistemas"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Inicia mudanças e faz improvisações"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Indelicadeza e crítica"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Mal-humorado, chateia-se com a rotina; positivo e pioneiro"
+    },
+    {
+     "t": "MEDO",
+     "p": "Não ser influente; falhar"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Mostrar entusiasmo; tornar-se mais verbal e orientado para a equipe; agir e não só falar"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os criativos são pessoas sensíveis aos problemas e são caracterizados pela criatividade. São determinados e podem ter grande inteligência combinada com reações rápidas. Perseguem todas as possibilidades quando procuram uma solução para um problema. Exibem percepção quando focalizam projetos. Sua busca por resultados tangíveis é contrabalançada tanto por esforço como por precisão. São perfeccionistas e podem vacilar para tomar decisões. Os criativos podem ter pouca postura social e podem ser frios e indelicados. Preferem trabalhar sozinhos e ofendem-se com restrições. Tendem a ser quietos e não confiam facilmente em alguém."
+     ]
+    },
+    {
+     "t": "PAULO",
+     "p": "Desenvolveu idéias novas e não usuais quando pregou sobre como a liberdade da graça superou o peso da Lei. Sua missão o levou para terras distantes e para situações hostis. Sua natureza indelicada e crítica pôde ser vista antes de sua conversão, mesmo que esta mesma natureza depois da conversão foi usada para confrontar questões difíceis que outros teriam evitado. Aprender a confrontar e corrigir em amor, fez de Paulo um tremendo exemplo e uma força construtiva no Reino."
+    },
+    {
+     "t": "MICAL",
+     "p": "Sua indelicadeza e tendência crítica voltou-se contra a expressão de louvor de Davi."
+    }
+   ]
+  },
+  "Visionário/ fundador/ aquele que desenvolve": {
+   "titulo": "Visionário/ fundador/ aquele que desenvolve",
+   "pag": 25,
+   "sub": "Salomão, Lídia (Eclesiastes 2.1; 1 Reis 9.10-28; Atos 16.13-15,40)",
+   "selo": "D puro",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Individualista, egoísta"
+    },
+    {
+     "t": "ALVO",
+     "p": "Novos desafios e oportunidades"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por padrões auto-estabelecidos"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Pela força de liderança por meio de soluções e poder de projeção"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "aceita responsabilidade, usa um método inovador"
+    },
+    {
+     "t": "ABUSO",
+     "p": "Controle, manipulação"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Agressivo, aumenta a independência e focaliza-se nas tarefas"
+    },
+    {
+     "t": "MEDO",
+     "p": "Perder o controle, ausência de desafios"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Desenvolver a paciência, espírito de equipe, atenção a detalhes"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os visionários possuem um ego muito forte e são individualistas com padrões muito elevados. Gostam de lidar com situações sozinhos, em vez de incluir outros no processo. Temem o que é mundano e procuram novos desafios. Podem manipular pessoas ou situações para alcançar seus objetivos. Os visionários possuem uma visão ampla e podem levar adiante um projeto com grande entusiasmo. Podem ser muito diretos e pouco comunicativos sob pressão e nem sempre obtêm todos os dados antes de tomar uma decisão."
+     ]
+    },
+    {
+     "t": "SALOMÃO",
+     "p": "Ele mostrou sua independência em suas referências a si mesmo em todos os seus escritos. Sua busca por novos desafios levou-o a encorajar a nação de Israel a grandes mudanças. Era um estudioso e sábio. Sua natureza manipulativa era evidente em suas negociações com Hirã enquanto construía o Templo, um acordo que ele não foi capaz de honrar mais tarde. Casou-se inúmeras vezes para conseguir territórios."
+    },
+    {
+     "t": "LÍDIA",
+     "p": "Mostrou individualismo em sua profissão. Ela persuadiu Paulo a ficar em sua casa."
+    }
+   ]
+  },
+  "Inspirador/influenciador/ implementador": {
+   "titulo": "Inspirador/influenciador/ implementador",
+   "pag": 26,
+   "sub": "Labão, Estêvão, Apolo (Gênesis 29.15-20; Atos 6,7; 18.24-28)",
+   "selo": "D igual I",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Muita energia, otimismo, estilo agressivo"
+    },
+    {
+     "t": "ALVO",
+     "p": "Controlar o ambiente"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por sua habilidade de comunicar e influenciar pessoas"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Pelo jeito simpático e pelo desejo por resultados"
+    },
+    {
+     "t": "VALORES PARA A CÉLULA",
+     "p": "Alcançar alvos por meio de pessoas; visionário"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Posição, a filosofia \"os fins justificam os meios\""
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Torna-se agitado, briguento e impaciente"
+    },
+    {
+     "t": "MEDO",
+     "p": "Perder, falhar, perder o prestígio"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Aumentar a sensibilidade, concluir o que inicia"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os inspiradores são pessoas de estilo agresivo que podem pegar uma idéia criativa e usá-la para um propósito prático. Usam métodos diretos, mas têm consideração pelas outras pessoas; podem convencer outros pela persuasão quando necessário. Os inspirdores são confiantes, orientados por objetivos e treinam pessoas para ajudá-las a alcançarem seus objetivos. Geralmente planejam bem o futuro e integram suas atividades para obterem melhores resultados. Os inspiradores podem ser impacientes e gastar pouco tempo com detalhes; conseqüentemente, o interesse em um projeto pode diminuir quando alguma mudança for feita. Eles buscam prestígio, autoridade e posição. São bons solucionadores de problemas, mas precisam relaxar e cadenciar o seu ritmo."
+     ]
+    },
+    {
+     "t": "LABÃO",
+     "p": "Ele teve sucesso em sua profissão. Influenciou pessoas e situações para tirar vantagem, mesmo que fora dos propósitos de Deus."
+    },
+    {
+     "t": "ESTÊVÃO",
+     "p": "Ele era conhecido por sua capacidade de falar em público e sua ousadia para testemunhar a respeito de Jesus. Ele era capaz de confrontar, como pode ser visto no debate público que teve diante do Sinédrio. Estêvão serve como inspiração pelo seu fervor pela vida, por outros e pelo Senhor."
+    }
+   ]
+  },
+  "Questionador/ investigador/ aquele que é coerente": {
+   "titulo": "Questionador/ investigador/ aquele que é coerente",
+   "pag": 26,
+   "sub": "Jacó, Ana, Tiago (Gênesis 29, 30, 32; Lucas 2.36-38; Atos 15.13-21)",
+   "selo": "S/D/C ou S/C/D",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Moderação calculada; acomodado"
+    },
+    {
+     "t": "ALVO",
+     "p": "Manter os sistemas claramente definidos; manter o \"status quo\""
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por padrões de amizade e lealdade"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Pela coerência de seu desempenho; adaptação"
+    },
+    {
+     "t": "VALORES PARA A CÉLULA",
+     "p": "Faz planos; consistente; relaciona-se bem com os outros; aplicado"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Modéstia, conservadorismo"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Carrega ressentimentos; guarda os conflitos dentro de si"
+    },
+    {
+     "t": "MEDO",
+     "p": "Mudança, desorganização"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Mostrar apreciação sincera; criar atalhos"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os questionadores são pacientes, controlados e gostam de procurar pistas e fatos. São serenos e amáveis. Planejam seu trabalho cuidadosamente mas agressivamente, fazendo perguntas e coletando dados. Trabalham de maneira consistente e sabem onde querem chegar. Relacionam-se bem com a maioria das pessoas, pois são atenciosos e pessoas simples. São consistentes e acomodados. Os questionadores demoram para tomar a iniciativa e não se adaptam rapidamente a mudanças. O status quo é bem-vindo para eles e podem ter problemas com prazos para realizar alguma tarefa. Relacionamentos íntimos são muito importantes para eles, mas são seletivos para escolher seus amigos. Almejam ambientes de trabalho conhecidos e precisam de inspiração, alguns desafios e apreciação sincera."
+     ]
+    },
+    {
+     "t": "JACÓ",
+     "p": "Ele era um homem prático como pode ser visto nos métodos que usou com relação à herança de Labão. Jacó pôde enfim casar-se com Raquel, depois de definir objetivos e ter perseverança. Ele também lutou contra Deus até receber a bênção. Pelo fato de ter feito mentalmente uma lista de ressentimentos contra Labão, ele foi franco e preciso quando surgiu a confrontação."
+    },
+    {
+     "t": "ANA",
+     "p": "Ela era uma profetisa viúva dedicada ao serviço na Casa de Deus. Ana experimentou por si mesma a fé e foi altamente recompensada quando pôde ver Jesus como criança. Isso mostra lealdade e consistência."
+    }
+   ]
+  },
+  "Pensador objetivo/ analítico/ aquele que é objetivo": {
+   "titulo": "Pensador objetivo/ analítico/ aquele que é objetivo",
+   "pag": 27,
+   "sub": "Lucas, Maria, Rute (Lucas 1.1-4; Lucas 1.26-56; Rute 2,3)",
+   "selo": "C Puro",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Rejeita agressões entre pessoas"
+    },
+    {
+     "t": "ALVO",
+     "p": "Ter o controle; precisão"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por resultados"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Por meio de um método lógico e analítico"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Obtém informações; avalia e testa dados; esforça-se por precisão / exatidão"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Passo lento; resistência a mudanças"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Introspecção, depressão"
+    },
+    {
+     "t": "MEDO",
+     "p": "Críticas, expor-se ao ridículo"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Estar mais aberto para emoções; compartilhar suas opiniões"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os pensadores objetivos (lógicos) são muito práticos, corretos e discretos. Avaliam-se e criticam-se a si mesmos e aos outros. Gostam de detalhes e lógica. Pelo fato de internalizarem informações, os pensadores lógicos analisam as situações repetidas vezes. Tendem a ser tímidos. Tomam decisões calmamente baseados na lógica e não em emoções, fazendo perguntas do tipo \"como\" e \"por quê\". Agem de maneira precisa, sistemática e analítica. Os pensadores objetivos são sensíveis em seus sentimentos e percepções e podem ser machucados facilmente. Precisam de linhas básicas e tempo para refletirem diante de mudanças."
+     ]
+    },
+    {
+     "t": "LUCAS",
+     "p": "Ele trabalhou muito próximo dos discípulos e pôde lembrar-se detalhadamente do que eles experimentaram. Ele lembrou dos eventos na ordem em que aconteceram e, quando se referia a si mesmo, usava \"nós\" e \"nos\", não chamando a atenção para si."
+    },
+    {
+     "t": "MARIA",
+     "p": "Ela ponderou a mensagem do anjo e recebeu isto com mansidão, suportando o seu chamado para ser mãe de Jesus."
+    }
+   ]
+  },
+  "Realista/ prático/ aquele que é estável": {
+   "titulo": "Realista/ prático/ aquele que é estável",
+   "pag": 27,
+   "sub": "Elias, Débora, Jonas (1 Reis 18, 19; Juízes 4, 5; Jonas)",
+   "selo": "C/I/S, C,S,I, I/S/C ou I/C/S",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Muita energia; otimista e sensível"
+    },
+    {
+     "t": "ALVO",
+     "p": "Alcançar resultados por meio de outros"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Pela habilidade de comunicar e pensar logicamente"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Por meio da amizade"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Bom contato com pessoas, cuidadoso"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Posição e padrões auto-impotos"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Torna-se agitado, impaciente e hipersensível"
+    },
+    {
+     "t": "MEDO",
+     "p": "Rejeição; perda da segurança; crítica"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Completar tarefas sem desanimar; diminuir as expectativas e melhorar a objetividade."
+    },
+    {
+     "t": "",
+     "p": [
+      "Os realistas são orientados para pessoas, e são fluentes e leais. Tendem a ser sensíveis e têm padrões elevados. Tomam decisões depois de saberem os fatos e uma quantidade aceitável de dados. Os realistas podem ser agitados; precisam ser mais diretos e menos subjetivos. Precisam de reconhecimento social e atenção pessoal. São amigáveis, entusiastas, informais, falantes e podem preocupar-se demais com o que os outros pensam. Tendem a intelectualizar muitos temas. Os realistas querem ser aceitos como membros da equipe e gostam de saber exatamente quais são as expectativas antes de iniciar um novo projeto. São pessoas conscientes que persuadem outros por meio da lógica e emoção. Precisam cuidar-se para não ser entusiastas e falantes em excesso."
+     ]
+    },
+    {
+     "t": "ELIAS",
+     "p": "Sua natureza forte e intensa foi exibida em sua luta para buscar o reconhecimento do povo pelo Deus de Israel. Criou um procedimento para alcançar seu objetivo quando desafiou os profetas de Baal. Também foi suscetível à depressão."
+    },
+    {
+     "t": "DÉBORA",
+     "p": "Ela tinha um caráter forte, governando Israel como juíza e profetisa."
+    }
+   ]
+  },
+  "Perfeccionista/ tradicionalista/ formal": {
+   "titulo": "Perfeccionista/ tradicionalista/ formal",
+   "pag": 28,
+   "sub": "Ester, Moisés e João (Ester 4; Êxodo 3, 4, 20, 32; João 19.26-27)",
+   "selo": "C/S ou S/C",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Retraído, cauteloso"
+    },
+    {
+     "t": "ALVO",
+     "p": "Segurança"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por padrões exatos, baseados no que os outros fazem"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Por meio de um método predeterminado; atenção com detalhes"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Consciencioso, mantém os padrões"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Dependência; padrões dominando atitudes e procedimentos"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Torna-se diplomático"
+    },
+    {
+     "t": "MEDO",
+     "p": "Antagonismo"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Mostrar maior confiança; melhorar a clareza e a independência no trabalho"
+    },
+    {
+     "t": "",
+     "p": [
+      "O perfeccionista é um pensador sistemático que tende a seguir procedimentos tanto na vida pessoal como profissional. Agem ordenadamente, de maneira pré-determinada, são precisos e atentos a detalhes. Agem com muita diplomacia e raramente discordam de seus colegas conscientemente. Extremamente conscientes, requerem esforço com exatidão no trabalho e na manutenção dos padrões elevados. Tendem a atolar-se em detalhes, especialmente quando decisões precisam ser tomadas. Os perfeccionistas querem procedimentos padronizados e nenhuma mudança repentina. Gostam de um ambiente seguro e protegido. Precisam desenvolver confiança e independência."
+     ]
+    },
+    {
+     "t": "ESTER",
+     "p": "Seu plano metódico e altruísta para falar com o rei trouxe salvação para a nação de Israel. Ela foi leal a seu povo acima de qualquer custo."
+    },
+    {
+     "t": "MOISÉS",
+     "p": "Somente um homem com a atenção meticulosa para detalhes e organização que ele tinha, poderia receber a Lei de Deus e guiar uma nação inteira por mais de 40 anos. Ele também mostrou a insegurança de um perfeccionista para aceitar o seu chamado."
+    }
+   ]
+  },
+  "Incentivador/ comunicador/ aquele que persuade": {
+   "titulo": "Incentivador/ comunicador/ aquele que persuade",
+   "pag": 28,
+   "sub": "Pedro, Rebeca (Mateus 16, 26; Atos 3; Gênesis 24)",
+   "selo": "I/D",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Confia nas pessoas, entusiasta"
+    },
+    {
+     "t": "ALVO",
+     "p": "Manter amizades; obter autoridade e prestígio"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Por aceitação positiva"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Por meio de relacionamentos pessoais e adaptação"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Estabilidade; confiável; têm muitos amigos; bom ouvinte; bom para resolver problemas entre pessoas"
+    },
+    {
+     "t": "ABUSO",
+     "p": "Método indireto; tolerância"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Torna-se persuadível; será organizado se a organização melhorar a sua imagem"
+    },
+    {
+     "t": "MEDO",
+     "p": "Rejeição; tirarem vantagem dele"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Estabelecer prazos realistas; diminuir a necessidade de ser aceito por todas as pessoas"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os comunicadores / incentivadores são líderes que integram as pessoas que trabalham com e por meio de pessoas. Têm um espírito extrovertido, alto interesse por pessoas e a habilidade de obter respeito e admiração de diferentes tipos de pessoas. Trabalham de maneira amigável, enquanto se esforçam para ganhar os outros para seus objetivos e para \"vender\" o seu ponto-de-vista. Podem ser desatentos para pequenas coisas. Os comunicadores podem agir impulsivamente, podem ser entusiastas em excesso e podem \"vender mais do que existe para ser vendido\". Podem superestimar suas habilidades para motivar pessoas ou mudar o comportamento dos outros. Buscam libertar-se de rotinas e desejam autoridade e prestígio. Necessitam de uma variedade de atividades e trabalham de maneira mais eficiente quando dados analíticos são providenciados por outros. Precisam de atribuições que requerem mobilidade e mudança."
+     ]
+    },
+    {
+     "t": "PEDRO",
+     "p": "Ele mostrou a capacidade verbal de persuasão de um comunicador. Ele tornou-se um evangelista em virtude da ousadia e inspiração de seus sermões. Também superestimou a si mesmo quando proclamou que nunca iria negar a Jesus."
+    },
+    {
+     "t": "REBECA",
+     "p": "Não temeu casar com um homem que ela nunca tinha visto."
+    }
+   ]
+  },
+  "Especialista/ técnico/ aquele que é constante": {
+   "titulo": "Especialista/ técnico/ aquele que é constante",
+   "pag": 29,
+   "sub": "Isaque, Dorcas (Gênesis 26, 27; Atos 9.36-38)",
+   "selo": "S puro",
+   "secoes": [
+    {
+     "t": "EMOÇÕES",
+     "p": "Constante, calculista, reservado"
+    },
+    {
+     "t": "ALVO",
+     "p": "Manter o status quo e um ambiente com poucas mudanças"
+    },
+    {
+     "t": "FORMA DE AVALIAR OS OUTROS",
+     "p": "Inicialmente por padrões de amizade e então por competência"
+    },
+    {
+     "t": "FORMA DE INFLUENCIAR OS OUTROS",
+     "p": "Por um desempenho consistente; atitudes de adaptação"
+    },
+    {
+     "t": "VALOR PARA A CÉLULA",
+     "p": "Estabilidade, constância, capaz de prever uma situação"
+    },
+    {
+     "t": "ABUSA",
+     "p": "Resistência a correr riscos e a mudanças"
+    },
+    {
+     "t": "REAÇÃO À PRESSÃO",
+     "p": "Irá adaptar-se à autoridade"
+    },
+    {
+     "t": "MEDO",
+     "p": "Perda da segurança; mudanças não planejadas"
+    },
+    {
+     "t": "PARA MELHORAR A EFICIÊNCIA",
+     "p": "Estabelecer auto-confiança baseada no retorno que lhe é trazido; desenvolver abertura a mudanças"
+    },
+    {
+     "t": "",
+     "p": [
+      "Os especialistas são pessoas consistentes que trabalham para manter um ambiente que não tenha mudanças. Trabalham bem com a maioria dos outros estilos por causa do seu comportamento controlado e modesto. São pacientes, leais e sempre ajudam seus amigos. As amizades são desenvolvidas lenta e seletivamente. Os especialistas não se chateiam com rotinas e trabalham melhor se existirem prazos e regras claramente estabelecidas. Podem pedir ajuda e supervisão nos estágios iniciais de novos projetos. Os especialistas precisam de tempo para se ajustarem a mudanças e são relutantes em deixar o jeito antigo de realizar alguma tarefa. Irão evitar confrontação a quase todo custo e irão internalizar seus sentimentos. Quando pressionados, os técnicos tornam-se passivamente resistentes."
+     ]
+    },
+    {
+     "t": "ISAQUE",
+     "p": "Sua natureza estável foi importante para levar adiante a aliança de Deus com Abraão. Ele evitou conflitos quando disse que sua esposa era irmã dele e mais uma vez quando ele preferiu mudar-se a brigar."
+    },
+    {
+     "t": "DORCAS",
+     "p": "A Bíblia indica que ela era uma seguidora (discípula) da fé e uma mulher cheia de boas ações e realizações. Ela foi abençoada com vida e vigor por meio da oração de Paulo."
+    }
+   ]
+  }
+ },
+ "estilos": {
+  "D": [
+   {
+    "titulo": "O que o DISC mede",
+    "pag": 7,
+    "sub": "Mede como uma pessoa resolve problemas e responde a mudanças",
+    "secoes": [
+     {
+      "t": "Intensidade",
+      "p": "Quanto mais alto o valor D, tanto mais ativa e intensa a pessoa será na tentativa de superar problemas e obstáculos. Quanto mais baixo o valor D, tanto mais forte será a tendência de obter dados antes de tomar uma decisão."
+     },
+     {
+      "t": "Quando num ambiente hostil",
+      "p": "O D alto reage de forma direta e agressiva."
+     },
+     {
+      "t": "Emoção",
+      "p": "O fator D dá a medida da raiva. Pessoas com o D muito alto ficam com raiva rapidamente. Pessoas com D baixo demoram para ficar com raiva."
+     }
+    ]
+   },
+   {
+    "titulo": "Visão panorâmica dos estilos de personalidade",
+    "pag": 8,
+    "sub": "3% da população. Dominante, Determinado e Diretivo. Gosta de ter papel ativo e é orientado para tarefas.",
+    "secoes": [
+     {
+      "t": "Características principais",
+      "p": "bom solucionador de problemas; corre riscos; ego forte; iniciativa própria; orientado para alvos."
+     },
+     {
+      "t": "Valor para a célula",
+      "p": "bom motivador; bom para organizar eventos; alta valorização do tempo; orientado para resultados."
+     },
+     {
+      "t": "Áreas de perigo",
+      "p": "discute muito; não gosta de rotina; extrapola a autoridade às vezes; chega a ser chato."
+     },
+     {
+      "t": "Grande medo",
+      "p": "alguém se aproveitar dele"
+     }
+    ]
+   },
+   {
+    "titulo": "Visão geral dos estilos de personalidade",
+    "pag": 11,
+    "sub": "Estilo D: Dominante, diretivo",
+    "secoes": [
+     {
+      "t": "Características gerais ...",
+      "l": [
+       "exigente",
+       "determinado",
+       "diretivo",
+       "ambicioso",
+       "pioneiro",
+       "gênio forte",
+       "competitivo",
+       "decidido",
+       "responsável",
+       "cético",
+       "lógico",
+       "independente"
+      ]
+     },
+     {
+      "t": "Pontos fortes...",
+      "l": [
+       "organizador estratégico das linhas mestras",
+       "valoriza muito o tempo",
+       "desafia o status quo",
+       "inovador",
+       "solucionador de problemas",
+       "corre riscos",
+       "auto-motivável"
+      ]
+     },
+     {
+      "t": "Limitações ...",
+      "l": [
+       "extrapola a autoridade",
+       "discute muito",
+       "não gosta de rotinas",
+       "concentra-se em si mesmo",
+       "difícil admitir que está errado"
+      ]
+     },
+     {
+      "t": "Grande medo ...",
+      "l": [
+       "alguém se aproveitar dele"
+      ]
+     },
+     {
+      "t": "Motivado por ...",
+      "l": [
+       "novos desafios e solução de problemas",
+       "poder e autoridade para correr riscos",
+       "livre de rotina e tarefas mundanas",
+       "mudança de ambiente em que trabalha e se diverte"
+      ]
+     },
+     {
+      "t": "Ambiente ideal ...",
+      "l": [
+       "inovador com foco no futuro",
+       "tarefas e atividades desafiadoras e não-rotineiras",
+       "livre de controle, supervisão e detalhes",
+       "Avaliação pessoal baseada em resultados, não em métodos"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Características do D predominante",
+    "pag": 13,
+    "sub": "O extrovertido, o \"fazedor\", o dominador Gosta de um ambiente ativo em que ele pode exercer autoridade",
+    "secoes": [
+     {
+      "t": "\"O líder\"",
+      "l": [
+       "Ego forte",
+       "Impaciente",
+       "Direto",
+       "Quer mudança",
+       "Faz muitas coisas ao mesmo tempo",
+       "Tem de ser confrontado",
+       "Gênio forte",
+       "Independente",
+       "Dominante",
+       "Decisivo"
+      ]
+     },
+     {
+      "t": "GRANDE MEDO... alguém aproveitar-se dele",
+      "p": "(Qualquer qualidade fora dos limites se torna uma fraqueza)"
+     },
+     {
+      "t": "O que outros admiram em nós · Em geral",
+      "l": [
+       "Gênio forte",
+       "produtivo",
+       "decisivo",
+       "prático",
+       "visionário",
+       "otimista",
+       "líder nato",
+       "forte anseio por mudança",
+       "precisa corrigir erros",
+       "não desanima facilmente",
+       "independente",
+       "auto-suficiente",
+       "não desiste quando está perdendo"
+      ]
+     },
+     {
+      "t": "O que outros admiram em nós · Nos relacionamentos na célula",
+      "l": [
+       "exerce liderança sadia",
+       "estabelece alvos para outros",
+       "motiva outros à ação",
+       "sabe a resposta certa",
+       "organiza as pessoas",
+       "tem pouca necessidade de amigos",
+       "trabalha para atividade em grupo",
+       "destaca-se em emergências"
+      ]
+     },
+     {
+      "t": "O que outros admiram em nós · Na célula e no ministério",
+      "l": [
+       "orientado por alvos",
+       "vê o quadro todo",
+       "bom organizador",
+       "busca soluções práticas",
+       "rápido para agir",
+       "delega trabalho e valoriza a produtividade",
+       "estimula a atividade",
+       "cresce com oposição"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\" · Em geral",
+      "l": [
+       "antipático",
+       "insensível e desatencioso",
+       "sarcástico",
+       "dificuldade em perdoar",
+       "dominador",
+       "discute muito",
+       "dogmático",
+       "orgulhoso",
+       "impaciente",
+       "tem dificuldade em relaxar",
+       "não elogia outros",
+       "não expressa sentimentos"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\" · Nos relacionamentos na célula",
+      "l": [
+       "tende a dominar outros",
+       "ocupado demais para ter tempo para a família e os amigos",
+       "espera padrões elevados dos outros",
+       "tende a \"usar\" os outros",
+       "não precisa da aprovação de outros",
+       "não consegue dizer \"perdoe-me\"",
+       "acha que sempre está certo",
+       "possessivo"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\" · Na célula e no ministério",
+      "l": [
+       "baixa tolerância a erros",
+       "espera que outros cuidem de detalhes",
+       "chateia-se com histórias sentimentais",
+       "toma decisões precipitadas",
+       "rude ou sem tato",
+       "manipulativo e exigente",
+       "fins justificam os meios",
+       "o trabalho pode tornar-se seu deus",
+       "cobra muito dos outros"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sugestões para os membros das células",
+    "pag": 32,
+    "sub": "",
+    "secoes": [
+     {
+      "t": "\"Os D predominantes gostam quando você...\"",
+      "l": [
+       "é breve, direto e vai direto ao ponto quando está explicando alguma coisa",
+       "faz perguntas do tipo \"o que\" e não \"como\"",
+       "focaliza resultados (lembre-se que eles buscam resultados)",
+       "dá a eles os pontos principais quando está descrevendo uma situação",
+       "sugere caminhos para ajudá-los a solucionar problemas",
+       "enfatiza os benefícios quando está apresentando suas idéias",
+       "prefere os fatos às emoções quando concorda com alguém",
+       "discute um problema com o desejo de mostrar resultados"
+      ]
+     },
+     {
+      "t": "Mas têm dificuldades quando você...",
+      "l": [
+       "divaga ou fica repetindo o mesmo assunto",
+       "focaliza nos problemas e não nas soluções",
+       "faz generalizações",
+       "faz afirmações sem fundamento"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Método-tarefa",
+    "pag": 33,
+    "sub": "Como cada estilo de personalidade aprende a respeito de novos materiais e lida com instruções na célula",
+    "secoes": [
+     {
+      "t": "\"Eu gosto de fazer as coisas do meu modo.\"",
+      "l": [
+       "\"Sobre o que é esse material?\"",
+       "\"Deixe-me ajudar a ensinar e falar.\"",
+       "\"Resuma os pontos principais de sua história.\"",
+       "\"Deixe-me ser o responsável pela reunião.\"",
+       "\"Ensine-me novas coisas que me desafiem.\""
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Estilos na Igreja",
+    "pag": 34,
+    "sub": "De que forma cada estilo de personalidade prefere envolver-se nas atividades e funções da igreja e da célula",
+    "secoes": [
+     {
+      "t": "\"Um membro com D predominante:\"",
+      "l": [
+       "quer resultados imediatos do seu envolvimento no grupo.",
+       "se tornará um participante ativo da comunidade.",
+       "é atraído por levantamento de fundos, programas de construção, campanhas evangelísticas e administração da igreja ou da célula."
+      ]
+     }
+    ]
+   }
+  ],
+  "I": [
+   {
+    "titulo": "O que o DISC mede",
+    "pag": 7,
+    "sub": "Mede como uma pessoa se esforça para influenciar ou persuadir outras pessoas.",
+    "secoes": [
+     {
+      "t": "Intensidade",
+      "p": "Quanto mais alto o valor I, tanto mais verbal e persuasiva a pessoa é ao tentar influenciar outras com seu modo de pensar. Quanto mais baixo o valor I, tanto mais a pessoa usa dados e fatos."
+     },
+     {
+      "t": "Quando num ambiente hostil",
+      "p": "O I alto reage ativamente e tenta negociar um acordo ou desculpar-se rapidamente."
+     },
+     {
+      "t": "Emoção",
+      "p": "O fator I dá a medida do otimismo. Pessoas com I alto são alegres e otimistas. Pessoas com I baixo tendem a ser mais pessimistas."
+     }
+    ]
+   },
+   {
+    "titulo": "Visão panorâmica dos estilos de personalidade",
+    "pag": 8,
+    "sub": "12% da população. Influenciador, Inspirador e Impulsivo. Gosta de ter papel ativo e é orientado para pessoas.",
+    "secoes": [
+     {
+      "t": "Características principais",
+      "p": "extrovertido; falador; entusiasta; persuasivo; otimista; confiável e emotivo."
+     },
+     {
+      "t": "Valor para a célula",
+      "p": "bom encorajador; bom senso de humor; pacificador; criativo na solução de problemas."
+     },
+     {
+      "t": "Áreas de perigo",
+      "p": "desatento a detalhes; prefere popularidade a resultados tangíveis; ouve o que é \"conveniente\"; pode ser desorganizado."
+     },
+     {
+      "t": "Grande medo",
+      "p": "rejeição; perda de aprovação das pessoas."
+     }
+    ]
+   },
+   {
+    "titulo": "Visão geral dos estilos de personalidade",
+    "pag": 11,
+    "sub": "Estilo I: Influenciador, inspirador",
+    "secoes": [
+     {
+      "t": "Características gerais ...",
+      "l": [
+       "sociável",
+       "otimista",
+       "falante",
+       "polido (elegante)",
+       "entusiasta",
+       "persuasivo",
+       "caloroso",
+       "equilibrado",
+       "confiante",
+       "popular",
+       "verbal",
+       "independente"
+      ]
+     },
+     {
+      "t": "Pontos fortes...",
+      "l": [
+       "solucionador de problemas criativo",
+       "grande encorajador",
+       "motiva outros a agirem",
+       "senso de humor positivo",
+       "negocia conflitos, pacificador",
+       "de fácil relacionamento",
+       "bom vendedor"
+      ]
+     },
+     {
+      "t": "Limitações ...",
+      "l": [
+       "mais preocupado com popularidade do que com resultados tangíveis",
+       "desatento a detalhes",
+       "pouca concentração em um assunto",
+       "uso exagerado de gestos e expressões faciais"
+      ]
+     },
+     {
+      "t": "Grande medo ...",
+      "l": [
+       "rejeição"
+      ]
+     },
+     {
+      "t": "Motivado por ...",
+      "l": [
+       "elogios, louvor, reconhecimento, aceitação e aprovação",
+       "um ambiente amigável",
+       "liberdade quanto a regras e regulamentos",
+       "outras pessoas disponíveis para dar conta dos detalhes"
+      ]
+     },
+     {
+      "t": "Ambiente ideal ...",
+      "l": [
+       "procedimentos práticos",
+       "poucos conflitos e discussões",
+       "livre de controle e detalhes",
+       "um foro para expressar suas idéias",
+       "atividades de grupo no ambiente profissional ou social"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Características do I predominante",
+    "pag": 14,
+    "sub": "O expansivo, o otimista, o persuasivo Gosta de um ambiente ativo onde ele pode sentir-se aceito",
+    "secoes": [
+     {
+      "t": "\"O falante\"",
+      "l": [
+       "Emotivo",
+       "Orientado para pessoas",
+       "Desorganizado",
+       "Otimista",
+       "Encorajador",
+       "Influenciador",
+       "Entusiasta",
+       "Induz à ação",
+       "Mostra como fazer",
+       "Voltado para pessoas"
+      ]
+     },
+     {
+      "t": "GRANDE MEDO... perder aprovação da sociedade",
+      "p": "(Qualquer característica usada fora dos limites se torna uma fraqueza)"
+     },
+     {
+      "t": "O que outros admiraram em nós · Em geral",
+      "l": [
+       "extrovertido e carismático",
+       "caloroso e simpático",
+       "falante, festeiro",
+       "compassivo; mostra como fazer",
+       "coração generoso e sincero",
+       "bom senso de humor",
+       "boa memória para histórias",
+       "entusiasta e expressivo",
+       "bom de palco",
+       "mente aberta e pura",
+       "vive o momento",
+       "disposição para mudanças"
+      ]
+     },
+     {
+      "t": "O que outros admiraram em nós · Nos relacionamentos na célula",
+      "l": [
+       "é apreciado pelos outros",
+       "faz do desastre motivo para risada",
+       "é o personagem principal; faz amigos facilmente",
+       "cresce com realizações",
+       "admirado por outros",
+       "pede perdão rapidamente",
+       "gosta de atividades espontâneas"
+      ]
+     },
+     {
+      "t": "O que outros admiraram em nós · Na célula e no ministério",
+      "l": [
+       "voluntário para trabalhos",
+       "cria novas atividades",
+       "mostra boa aparência",
+       "criativo e inventivo",
+       "tem energia e entusiasmo",
+       "divertido",
+       "faz as coisas de forma brilhante",
+       "inspira outros a se envolverem",
+       "atrai outros para o trabalho"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Em geral",
+      "l": [
+       "indisciplinado",
+       "inquieto",
+       "desorganizado e improdutivo",
+       "ingênuo",
+       "egocêntrico",
+       "exagerado",
+       "inseguro",
+       "detém-se em trivialidades",
+       "egoísta e antipático",
+       "controlado pelas circunstâncias",
+       "pouca força de vontade",
+       "esquecido"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Nos relacionamentos na célula",
+      "l": [
+       "confiável",
+       "às vezes parece falso",
+       "ouve só o que quer",
+       "precisa ser o centro das atenções",
+       "domina a conversa",
+       "responde pelos outros",
+       "instável",
+       "sempre arranja desculpas"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Na célula e no ministério",
+      "l": [
+       "prefere falar a trabalhar",
+       "esquece as obrigações",
+       "não termina o que começou",
+       "confiança desaparece logo",
+       "indisciplinado",
+       "prioridades sem ordem",
+       "decide coisas por sentimento",
+       "distrai-se facilmente",
+       "perde tempo falando"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sugestões para os membros das células",
+    "pag": 32,
+    "sub": "",
+    "secoes": [
+     {
+      "t": "\"Os I predominantes gostam quando você...\"",
+      "l": [
+       "dá a eles uma oportunidade para falarem sobre suas idéias, outras pessoas e suas emoções",
+       "os ajuda a desenvolverem caminhos para transformar em ação o que eles falam",
+       "compartilha suas idéias e experiências com eles",
+       "reconhece suas realizações",
+       "dá a eles oportunidade para motivar e influenciar outras pessoas",
+       "mostra que os aceita",
+       "explica os detalhes, mas não se fixa neles",
+       "comunica-se com eles de forma amena e amigável"
+      ]
+     },
+     {
+      "t": "Mas têm dificuldades quando você...",
+      "l": [
+       "monopoliza a conversa",
+       "despreza o tempo social deles",
+       "ignora suas idéias e realizações",
+       "diz a eles o que fazer",
+       "dá a eles o trabalho detalhista"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Método-tarefa",
+    "pag": 33,
+    "sub": "Como cada estilo de personalidade aprende a respeito de novos materiais e lida com instruções na célula",
+    "secoes": [
+     {
+      "t": "\"Eu gosto de fazer as coisas da maneira mais divertida.\"",
+      "l": [
+       "\"Eu aprendo melhor em um clima descontraído.\"",
+       "\"Vamos aprender compartilhando nossas experiências.\"",
+       "\"Eu gostaria de me expressar e ter dinâmicas que permitam que eu fale para os outros o que eu sinto.\"",
+       "\"Eu vou entender melhor se puder ver.\""
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Estilos na Igreja",
+    "pag": 34,
+    "sub": "De que forma cada estilo de personalidade prefere envolver-se nas atividades e funções da igreja e da célula",
+    "secoes": [
+     {
+      "t": "\"Um membro com I predominante:\"",
+      "l": [
+       "mede seu envolvimento no grupo pela maneira que ele sente.",
+       "olha para a espontaneidade como oposta ao planejamento cuidadoso.",
+       "é atraído por atividades que envolvam amizade nos encontros do grupo e gosta de motivar os que estão de fora para se juntarem a eles e se envolverem no ministério."
+      ]
+     }
+    ]
+   }
+  ],
+  "S": [
+   {
+    "titulo": "O que o DISC mede",
+    "pag": 7,
+    "sub": "Mede o ritmo em que uma pessoa reage a mudanças",
+    "secoes": [
+     {
+      "t": "Intensidade",
+      "p": "Quanto mais alto o valor S, tanto mais a pessoa prefere começar e completar um projeto de cada vez. Quanto mais alto o S, mais resistente é a mudanças. Quanto mais baixo o valor S, tanto mais rápido é o ritmo e maior o desejo por mudanças."
+     },
+     {
+      "t": "Quando num ambiente hostil",
+      "p": "O S alto responde passivamente, normalmente sem emoção."
+     },
+     {
+      "t": "Emoção",
+      "p": "O fator S dá a medida da falta de sentimento. Quanto mais alto o valor S, menos sentimento esse indivíduo terá e mais difícil ele é de se descrever. Quanto mais baixo o valor S, tanto mais sentimental e expressiva a pessoa é."
+     }
+    ]
+   },
+   {
+    "titulo": "Visão panorâmica dos estilos de personalidade",
+    "pag": 8,
+    "sub": "69% da população. Seguro e Estável. Gosta de ter papel passivo e é orientado para pessoas.",
+    "secoes": [
+     {
+      "t": "Características principais",
+      "p": "caloroso; simpático; compreensivo; paciente; pacato; conseqüente."
+     },
+     {
+      "t": "Valor para a célula",
+      "p": "bom ouvinte; trabalha em equipe; leal; confiável; paciente e com boa empatia."
+     },
+     {
+      "t": "Áreas de perigo",
+      "p": "resistente a mudanças; \"guarda\" muita coisa; dificuldade com prioridades; muito sensível."
+     },
+     {
+      "t": "Grande medo",
+      "p": "perda de segurança e estabilidade."
+     }
+    ]
+   },
+   {
+    "titulo": "Visão geral dos estilos de personalidade",
+    "pag": 12,
+    "sub": "Estilo S: Seguro, estável",
+    "secoes": [
+     {
+      "t": "Características gerais ...",
+      "l": [
+       "conservador",
+       "leal",
+       "corporativo",
+       "previsível",
+       "intencional",
+       "introspectivo",
+       "passivo",
+       "paciente",
+       "possessivo",
+       "sistemático",
+       "resistente a mudanças",
+       "seguro"
+      ]
+     },
+     {
+      "t": "Pontos fortes...",
+      "l": [
+       "confiável",
+       "trabalhador leal de equipe",
+       "respeita autoridade",
+       "bom ouvinte, paciente e empático",
+       "bom para reconhecer conflitos",
+       "compreensivo, simpático",
+       "trabalha em equipe"
+      ]
+     },
+     {
+      "t": "Limitações ...",
+      "l": [
+       "resistente a mudanças",
+       "leva bastante tempo para ajustar-se",
+       "sensível a crítica e confrontação",
+       "dificuldade para estabelecer prioridades",
+       "dificuldade para tomar decisões rápidas"
+      ]
+     },
+     {
+      "t": "Grande medo ...",
+      "l": [
+       "perda da segurança"
+      ]
+     },
+     {
+      "t": "Motivado por ...",
+      "l": [
+       "reconhecimento pela lealdade",
+       "um ambiente seguro com poucos conflitos",
+       "nenhuma mudança súbita na maneira de agir ou estilo de vida",
+       "começar atividades que possam ser terminadas"
+      ]
+     },
+     {
+      "t": "Ambiente ideal ...",
+      "l": [
+       "uma atmosfera de equipe",
+       "procedimentos e sistemas práticos",
+       "estabilidade e previsibilidade",
+       "tarefas que possam ser completadas em um tempo definido",
+       "poucos conflitos e discussões"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Características do S predominante",
+    "pag": 15,
+    "sub": "O prático, o observador, o diplomata Gosta de um ambiente passivo em que ele pode ser apreciado",
+    "secoes": [
+     {
+      "t": "\"O ouvinte\"",
+      "l": [
+       "Leal",
+       "Trabalha em equipe",
+       "É uma pessoa com conteúdo",
+       "Orientado para a família",
+       "Alto nível de confiabilidade",
+       "Possessivo",
+       "Resiste a mudanças",
+       "Adapta-se lentamente",
+       "Competente",
+       "Estável"
+      ]
+     },
+     {
+      "t": "GRANDE MEDO... perder a segurança",
+      "p": "(Qualquer característica usada fora dos limites se torna uma fraqueza)"
+     },
+     {
+      "t": "O que os outros admiram em nós · Em geral",
+      "l": [
+       "agradável e diplomata",
+       "eficiente e organizado",
+       "confiável",
+       "conservador",
+       "líder relutante",
+       "leal",
+       "calmo e tranqüilo",
+       "paciente e equilibrado",
+       "quieto, mas espirituoso",
+       "simpático e bondoso",
+       "esconde emoções",
+       "prático"
+      ]
+     },
+     {
+      "t": "O que os outros admiram em nós · Nos relacionamentos na célula",
+      "l": [
+       "É um bom amigo",
+       "não tem pressa",
+       "consegue aceitar o bem e o mal",
+       "não se irrita facilmente",
+       "bom ouvinte",
+       "senso de humor seco",
+       "tem muitos amigos próximos",
+       "compassivo"
+      ]
+     },
+     {
+      "t": "O que os outros admiram em nós · Na célula e no ministério",
+      "l": [
+       "competente e seguro",
+       "pacificador e disposto para negociar",
+       "tem habilidades administrativas",
+       "mediador de problemas",
+       "evita conflitos",
+       "trabalha bem sob pressão",
+       "encontra o caminho mais fácil"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Em geral",
+      "l": [
+       "desmotivado",
+       "espectador",
+       "egoísta",
+       "avarento",
+       "age em defesa própria",
+       "indeciso",
+       "pouco entusiasta",
+       "teimoso",
+       "evita responsabilidade",
+       "medroso",
+       "abre mão de valores muito facilmente"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Nos relacionamentos na célula",
+      "l": [
+       "não muda",
+       "não organiza bem",
+       "leva a vida folgadamente",
+       "esfria o entusiasmo",
+       "fica sem se envolver",
+       "indiferente a planos",
+       "julga outros",
+       "sarcástico e irritante"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Na célula e no ministério",
+      "l": [
+       "não orientado para alvos",
+       "pouca auto-motivação",
+       "difícil mover-se",
+       "não gosta de ser empurrado",
+       "desencoraja outros",
+       "observador",
+       "lento"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sugestões para os membros das células",
+    "pag": 32,
+    "sub": "",
+    "secoes": [
+     {
+      "t": "\"Os S predominantes gostam quando você...\"",
+      "l": [
+       "expressa um interesse sincero pela vida deles como pessoas",
+       "responde as perguntas do tipo \"como\"",
+       "define claramente seus objetivos, procedimentos ou seu envolvimento no trabalho geral",
+       "é paciente com eles",
+       "oferece apreciação sincera",
+       "permite que eles tenham tempo para adaptar-se a mudanças",
+       "apresenta mudanças e idéias de maneira não ameaçadora",
+       "dá retorno do trabalho deles"
+      ]
+     },
+     {
+      "t": "Mas têm dificuldades quando você...",
+      "l": [
+       "é abusado ou agressivo em excesso",
+       "é exigente",
+       "confronta"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Método-tarefa",
+    "pag": 33,
+    "sub": "Como cada estilo de personalidade aprende a respeito de novos materiais e lida com instruções na célula",
+    "secoes": [
+     {
+      "t": "\"Eu quero fazer as coisas do jeito mais fácil.\"",
+      "l": [
+       "\"Vá um pouco mais devagar para eu poder processar essas mudanças.\"",
+       "\"Recapitule isso mais uma vez.\"",
+       "\"Ajude-me a entender isso aqui.\"",
+       "\"Eu não quero fazer ondas. Eu quero aprender da maneira que seja melhor para o grupo.\""
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Estilos na Igreja",
+    "pag": 34,
+    "sub": "De que forma cada estilo de personalidade prefere envolver-se nas atividades e funções da igreja e da célula",
+    "secoes": [
+     {
+      "t": "\"Um membro com S predominante:\"",
+      "l": [
+       "avalia a igreja e a célula por sua tradição.",
+       "serve sem sentimento de culpa.",
+       "é atraído por oração e louvor, mas não precisa necessariamente liderar esses momentos. É um grande apoio para a igreja e para os líderes das células. O estilo S aconselha muito bem as pessoas em suas necessidades."
+      ]
+     }
+    ]
+   }
+  ],
+  "C": [
+   {
+    "titulo": "O que o DISC mede",
+    "pag": 7,
+    "sub": "Mede como uma pessoa reage às regras e regulamentos colocados por outros",
+    "secoes": [
+     {
+      "t": "Intensidade",
+      "p": "Quanto mais alto o valor C, tanto mais a pessoa se submete a regras estabelecidas pelos outros. Quanto mais baixo o valor C, mais a pessoa busca a sua independência."
+     },
+     {
+      "t": "Quando num ambiente hostil",
+      "p": "O C alto irá responder passivamente e normalmente irá se retirar."
+     },
+     {
+      "t": "Emoção",
+      "p": "O fator C dá a medida do medo. Quanto mais alta a intensidade de C, mais a pessoa é motivada pelo medo. Quanto menor o valor C, menos temerosa é a pessoa."
+     }
+    ]
+   },
+   {
+    "titulo": "Visão panorâmica dos estilos de personalidade",
+    "pag": 8,
+    "sub": "16% da população. Condescendente, Cauteloso e Correto. Gosta de ter papel passivo e é orientado para tarefas.",
+    "secoes": [
+     {
+      "t": "Características principais",
+      "p": "pensa e repensa as coisas a fundo; preciso; padrões elevados; cuidadoso; sistemático."
+     },
+     {
+      "t": "Valor para a célula",
+      "p": "bom organizador; segue e obedece orientações; humor equilibrado; esclarece bem as situações."
+     },
+     {
+      "t": "Áreas de perigo",
+      "p": "encontra falhas facilmente; focaliza detalhes, podendo perder a visão geral; às vezes é muito crítico."
+     },
+     {
+      "t": "Grande medo",
+      "p": "Crítica pelo trabalho e esforço."
+     }
+    ]
+   },
+   {
+    "titulo": "Visão geral dos estilos de personalidade",
+    "pag": 12,
+    "sub": "Estilo C: Complacente, condescendente",
+    "secoes": [
+     {
+      "t": "Características gerais ...",
+      "l": [
+       "conservador",
+       "calculista",
+       "marcha-lenta",
+       "estável",
+       "dependente",
+       "cuidadoso",
+       "tradicional",
+       "caprichoso",
+       "sistemático",
+       "preciso",
+       "discreto",
+       "diplomático"
+      ]
+     },
+     {
+      "t": "Pontos fortes...",
+      "l": [
+       "perspectiva: ser \"a âncora da verdade\"",
+       "consciencioso e de humor equilibrado",
+       "minucioso em todas as atividades",
+       "define situações; obtém, analisa e testa informações",
+       "pensador criativo",
+       "habilidade em organizar dados"
+      ]
+     },
+     {
+      "t": "Limitações ...",
+      "l": [
+       "precisa ter claros limites para ação e relacionamentos",
+       "limitado por procedimentos e métodos",
+       "atola-se em detalhes",
+       "prefere não verbalizar sentimentos",
+       "prefere ceder a discutir"
+      ]
+     },
+     {
+      "t": "Grande medo ...",
+      "l": [
+       "crítica"
+      ]
+     },
+     {
+      "t": "Motivado por ...",
+      "l": [
+       "padrões elevados",
+       "interação social limitada",
+       "tarefas detalhadas",
+       "organização lógica das informações"
+      ]
+     },
+     {
+      "t": "Ambiente ideal ...",
+      "l": [
+       "tarefas e projetos que podem ser acompanhados até o final",
+       "tarefas especializadas ou técnicas",
+       "trabalho prático metódico e rotineiro",
+       "poucos conflitos e discussões",
+       "instruções para o trabalho, e confirmação de que está fazendo o que é esperado"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Características do C predominante",
+    "pag": 16,
+    "sub": "O introvertido, o analista, o idealista Gosta de um ambiente passivo que ele pode controlar",
+    "secoes": [
+     {
+      "t": "\"O pensador\"",
+      "l": [
+       "Orientado para detalhes",
+       "Sensível",
+       "Preciso",
+       "Faz perguntas",
+       "Analítico",
+       "Controlado",
+       "Condescendente",
+       "Talentoso",
+       "Competente",
+       "Perfeccionista"
+      ]
+     },
+     {
+      "t": "GRANDE MEDO... Crítica, mudança nas circunstâncias ou condições",
+      "p": "(Qualquer qualidade usada fora dos limites se torna uma fraqueza)"
+     },
+     {
+      "t": "O que os outros admiram em nós · Em geral",
+      "l": [
+       "analítico e idealista",
+       "pensador voltado ao debate",
+       "leal",
+       "sensível",
+       "sacrifica-se",
+       "auto-disciplinado",
+       "sério e com propósitos",
+       "excêntrico",
+       "talentoso e criativo",
+       "artista ou com dons musicais",
+       "filósofo e poeta",
+       "apreciador da beleza"
+      ]
+     },
+     {
+      "t": "O que os outros admiram em nós · Nos relacionamentos na célula",
+      "l": [
+       "estabelece padrões elevados",
+       "quer tudo feito corretamente",
+       "é o último a desistir",
+       "sacrifica-se por outros",
+       "encoraja o estudo aprofundado",
+       "faz amizades cuidadosamente",
+       "satisfaz-se em ficar atrás do palco",
+       "evita receber atenção"
+      ]
+     },
+     {
+      "t": "O que os outros admiram em nós · Na célula e no ministério",
+      "l": [
+       "orientado pelo programa",
+       "perfeccionista",
+       "padrões elevados",
+       "orientado para detalhes",
+       "econômico",
+       "enxerga o problema",
+       "encontra soluções criativas",
+       "deseja terminar um projeto",
+       "gosta de tabelas, gráficos e figuras"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Em geral",
+      "l": [
+       "mal-humorado e negativo",
+       "crítico",
+       "rígido e legalista",
+       "auto-centrado e sensível",
+       "vingativo",
+       "perseguidor",
+       "anti-sociável",
+       "teórico e não-prático",
+       "tem falsa humildade",
+       "ouve somente o que interessa",
+       "introspectivo e baixa auto-estima",
+       "tendência a ser hipocondríaco"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Nos relacionamentos na célula",
+      "l": [
+       "alvos irreais",
+       "muito meticuloso",
+       "torna-se mártir e rabugento",
+       "vive por meio de outros",
+       "inseguro socialmente",
+       "crítico e com dificuldade para perdoar",
+       "não demonstra afeto",
+       "dificuldade para esquecer feridas"
+      ]
+     },
+     {
+      "t": "O que deixa os outros \"doidos\"... · Na célula e no ministério",
+      "l": [
+       "não orientado para pessoas",
+       "depressivo diante de imperfeições",
+       "escolhe trabalhos difíceis",
+       "planejador compulsivo",
+       "prefere analisar a trabalhar",
+       "auto-depreciativo",
+       "difícil de agradar",
+       "estabelece padrões irreais",
+       "profunda necessidade de aprovação"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Sugestões para os membros das células",
+    "pag": 32,
+    "sub": "",
+    "secoes": [
+     {
+      "t": "\"Os C predominantes gostam quando você...\"",
+      "l": [
+       "dá apoio a suas idéias com informações exatas",
+       "é específico quando dá alguma explicação",
+       "é paciente, persistente e diplomático quando faz explanações",
+       "prefere os fatos às emoções quando concorda com alguém",
+       "deixa que eles tenham o espaço e independência deles",
+       "diz para eles quais são as suas expectativas com relação a eles",
+       "dá a eles os prós e os contras de um argumento"
+      ]
+     },
+     {
+      "t": "Mas têm dificuldades quando você...",
+      "l": [
+       "se recusa a explicar os detalhes",
+       "responde as perguntas vagamente ou sem profundidade",
+       "os surpreende com novas informações"
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Método-tarefa",
+    "pag": 33,
+    "sub": "Como cada estilo de personalidade aprende a respeito de novos materiais e lida com instruções na célula",
+    "secoes": [
+     {
+      "t": "\"Eu quero fazer as coisas da maneira certa.\"",
+      "l": [
+       "\"Responda minhas perguntas com informações de qualidade.\"",
+       "\"Dê-me fatos e dados.\"",
+       "\"Deixe-me fazer os relatórios do grupo e tomar notas.\"",
+       "\"Fale de suas expectativas sinceramente.\"",
+       "\"Dê-me um trabalho para fazer, então deixe-me sozinho para executá-lo.\""
+      ]
+     }
+    ]
+   },
+   {
+    "titulo": "Estilos na Igreja",
+    "pag": 34,
+    "sub": "De que forma cada estilo de personalidade prefere envolver-se nas atividades e funções da igreja e da célula",
+    "secoes": [
+     {
+      "t": "\"Um membro com C predominante:\"",
+      "l": [
+       "avalia a igreja e a célula pela ênfase dada ao corpo.",
+       "serve com sentimento de sacrifício, freqüentemente preenchendo áreas que requerem esforço cuidadoso e persistente.",
+       "sente-se confortável com programas que envolvam a vida do corpo. Adora encontros de célula, estudos bíblicos, classes familiares, seminários para crescimento no casamento e conferências bíblicas."
+      ]
+     }
+    ]
+   }
+  ]
+ }
+}

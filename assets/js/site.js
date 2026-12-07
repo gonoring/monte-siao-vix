@@ -220,3 +220,35 @@
     });
   }
 })();
+
+// Página da pregação aberta pela página de palavras: ?palavra=<termo> destaca a
+// primeira ocorrência na transcrição e centraliza. Substitui o fragmento #:~:text=,
+// que só funciona em clique humano e não existe em todo navegador (2026-12-07).
+(function () {
+  "use strict";
+  var termo = new URLSearchParams(location.search).get("palavra");
+  var prosa = document.querySelector(".transcricao .prosa");
+  if (!termo || !prosa) return;
+  var sem = function (t) { return t.normalize("NFD").replace(/[̀-ͯ]/g, "").toLowerCase(); };
+  var alvo = sem(termo), letra = /[a-z0-9]/;
+  var it = document.createTreeWalker(prosa, NodeFilter.SHOW_TEXT), no, achou = null;
+  while (!achou && (no = it.nextNode())) {
+    var t = sem(no.nodeValue), k = t.indexOf(alvo);
+    while (k >= 0) {
+      var antes = k ? t[k - 1] : " ", depois = t[k + alvo.length] || " ";
+      // aceita o plural simples, já que a contagem soma singular e plural
+      if (!letra.test(antes) && (!letra.test(depois) || (depois === "s" && !letra.test(t[k + alvo.length + 1] || " ")))) { achou = [no, k]; break; }
+      k = t.indexOf(alvo, k + 1);
+    }
+  }
+  if (!achou) return;
+  var r = document.createRange();
+  r.setStart(achou[0], achou[1]);
+  r.setEnd(achou[0], achou[1] + alvo.length);
+  var m = document.createElement("mark");
+  m.className = "palavra-alvo";
+  r.surroundContents(m);
+  var ir = function () { m.scrollIntoView({ block: "center", behavior: "instant" }); };
+  requestAnimationFrame(function () { requestAnimationFrame(ir); });
+  window.addEventListener("load", ir);
+})();

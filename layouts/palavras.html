@@ -1,0 +1,235 @@
+{{ define "bodyclass" }}pg-palavras{{ end }}
+{{ define "main" }}
+<header class="cab">
+  <h1>Palavras das pregações</h1>
+  <p>O que se diz no púlpito, contado palavra por palavra em todas as transcrições do acervo.</p>
+</header>
+
+<div class="pal" id="pal" data-dados="{{ "dados/palavras.json" | relURL }}" data-base="{{ "" | relURL }}">
+  <p class="pal-carregando" id="pal-carregando">Carregando as contagens…</p>
+
+  <div class="pal-numeros" id="pal-numeros" hidden>
+    <div><b id="n-total"></b><span>palavras transcritas</span></div>
+    <div><b id="n-vocab"></b><span>palavras de conteúdo diferentes</span></div>
+    <div><b id="n-preg"></b><span>pregações</span></div>
+    <div><b id="n-pregadores"></b><span>pregadores</span></div>
+    <div><b id="n-horas"></b><span>horas de áudio</span></div>
+  </div>
+
+  <section class="pal-secao" id="pal-corpo" hidden>
+    <label class="pal-escolha">
+      <span>Mostrar as palavras de</span>
+      <select id="escopo"></select>
+    </label>
+    <div id="nuvem" aria-label="Nuvem de palavras"></div>
+    <p class="pal-nota">O tamanho de cada palavra acompanha o número de vezes em que foi dita, com singular e plural somados. Toque em uma palavra para ver em quais pregações ela mais aparece.</p>
+
+    <div class="pal-duas">
+      <section>
+        <h2 id="t-ranking">As vinte mais ditas</h2>
+        <ol class="barras" id="ranking"></ol>
+      </section>
+      <section>
+        <h2>Onde aparece <span id="palavra"></span></h2>
+        <p class="pal-nota" id="onde-resumo"></p>
+        <ol class="barras barras-onde" id="detalhe"></ol>
+        <p class="pal-nota">Barras em ocorrências por mil palavras da pregação, para comparar falas de duração diferente; à direita, o número de ocorrências. Toque no título para abrir a pregação na palavra.</p>
+      </section>
+    </div>
+
+    <section class="pal-distingue">
+      <h2 id="t-distingue">O que distingue cada pregador</h2>
+      <p class="pal-nota" id="n-distingue"></p>
+      <div class="pal-lista" id="distingue"></div>
+      <p class="pal-mais"><button type="button" id="dist-mais" hidden>Mostrar mais</button></p>
+    </section>
+
+    <p class="pal-nota pal-sobre">Sobre a contagem: artigos, preposições, pronomes, verbos auxiliares e marcas de fala (né, aí, então, amém) ficaram de fora, e singular e plural contam juntos sob a forma singular. As transcrições são automáticas: nomes próprios podem aparecer com mais de uma grafia e algumas palavras saem deturpadas. As formas deturpadas já conhecidas dos nomes do Pr. Jucimar, da Pra. Magah e do Pr. Lyncoln foram unificadas na contagem. Os pregadores com três mensagens ou mais aparecem agrupados; as palavras que distinguem cada um são as que ele diz muito e o acervo diz pouco.</p>
+  </section>
+</div>
+
+<script>
+(function () {
+  "use strict";
+  var raiz = document.getElementById("pal");
+  var BASE = raiz.dataset.base;
+  var $ = function (id) { return document.getElementById(id); };
+  var nf = function (n) { return n.toLocaleString("pt-BR"); };
+  var MES = ["jan.", "fev.", "mar.", "abr.", "maio", "jun.", "jul.", "ago.", "set.", "out.", "nov.", "dez."];
+  var dia = function (iso) { var p = iso.split("-"); return Number(p[2]) + " " + MES[Number(p[1]) - 1] + " " + p[0]; };
+  function novo(tag, props, filhos) {
+    var e = document.createElement(tag);
+    if (props) Object.keys(props).forEach(function (k) { e[k] = props[k]; });
+    (filhos || []).forEach(function (f) { if (f) e.append(f); });
+    return e;
+  }
+  var url = function (s, w) { return BASE + "pregacoes/" + s.u + "/" + (w ? "?palavra=" + encodeURIComponent(w) : ""); };
+  var D, ORDEM, P = { tipo: "todas", i: -1, palavra: null, limite: 20 };
+
+  function listaP() {
+    if (P.tipo === "p") return D.pregadores[P.i].top;
+    if (P.tipo === "s") return D.sermoes[P.i].top;
+    return D.top;
+  }
+  function escolher(w) { if (D.w[w]) { P.palavra = w; marcar(); ranking(); detalhe(); } }
+  function marcar() {
+    document.querySelectorAll("#nuvem button").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.w === P.palavra ? "true" : "false"); });
+  }
+
+  var tela = document.createElement("canvas").getContext("2d");
+  function nuvem() {
+    var caixa = $("nuvem"), W = caixa.clientWidth;
+    if (!W) return;
+    var estreito = W < 520;
+    var H = Math.round(estreito ? W * 1.15 : Math.max(340, Math.min(W * 0.55, 560)));
+    var palavras = listaP().slice(0, estreito ? 45 : 85);
+    var rmax = Math.sqrt(palavras[0][1]), rmin = Math.sqrt(palavras[palavras.length - 1][1]);
+    var fmax = Math.max(44, Math.min(W / 6.5, 118)), fmin = estreito ? 12 : 13;
+    var familia = getComputedStyle(caixa).getPropertyValue("--fonte-nuvem") || "serif";
+    var postos = [];
+    caixa.textContent = "";
+    caixa.style.height = H + "px";
+    palavras.forEach(function (par) {
+      var w = par[0], n = par[1];
+      var fs = Math.round(fmin + (fmax - fmin) * (Math.sqrt(n) - rmin) / Math.max(rmax - rmin, 0.001));
+      tela.font = fs + "px " + familia;
+      var lw = Math.ceil(tela.measureText(w).width) + 8, lh = Math.ceil(fs * 1.0) + 4, achou = null;
+      for (var t = 0; t < 900 && !achou; t += 0.2) {
+        var x = W / 2 + 1.4 * t * Math.cos(t) * (W / H) - lw / 2;
+        var y = H / 2 + 1.4 * t * Math.sin(t) - lh / 2;
+        if (x < 0 || y < 0 || x + lw > W || y + lh > H) continue;
+        var livre = postos.every(function (p) { return x + lw < p.x || p.x + p.w < x || y + lh < p.y || p.y + p.h < y; });
+        if (livre) achou = { x: x, y: y, w: lw, h: lh };
+      }
+      if (!achou) return;
+      postos.push(achou);
+      var b = novo("button", { type: "button", textContent: w });
+      b.dataset.w = w;
+      b.setAttribute("aria-label", w + ", " + nf(n) + " ocorrências");
+      b.style.cssText = "left:" + (achou.x + 4) + "px;top:" + (achou.y + 2) + "px;font-size:" + fs + "px";
+      if (fs < 18) b.classList.add("miuda");
+      b.addEventListener("click", function () { escolher(w); });
+      caixa.append(b);
+    });
+    marcar();
+  }
+
+  function linha(rotulo, fracao, valor, sel, href, dica) {
+    var r = href ? novo("a", { className: "rot", textContent: rotulo, href: href }) : novo("button", { type: "button", className: "rot", textContent: rotulo });
+    if (dica) r.title = dica;
+    var barra = novo("i"); barra.style.width = Math.max(fracao * 100, fracao > 0 ? 1 : 0) + "%";
+    return [novo("li", { className: sel ? "sel" : "" }, [r, novo("span", { className: "trilho" }, [barra]), novo("span", { className: "val", textContent: valor })]), r];
+  }
+  function ranking() {
+    var l = listaP().slice(0, 20), max = l[0][1], ol = $("ranking");
+    ol.textContent = "";
+    l.forEach(function (par) {
+      var x = linha(par[0], par[1] / max, nf(par[1]), par[0] === P.palavra);
+      x[1].addEventListener("click", function () { escolher(par[0]); });
+      ol.append(x[0]);
+    });
+    $("t-ranking").textContent = P.tipo === "todas" ? "As vinte mais ditas no acervo"
+      : P.tipo === "p" ? "As vinte mais ditas por " + D.pregadores[P.i].nome : "As vinte mais ditas nesta pregação";
+  }
+  function noEscopo(i) {
+    return P.tipo === "s" ? i === P.i : P.tipo === "p" ? D.pregadores[P.i].idx.indexOf(i) >= 0 : false;
+  }
+  function detalhe() {
+    var w = P.palavra, info = D.w[w], ol = $("detalhe");
+    $("palavra").textContent = "“" + w + "”";
+    $("onde-resumo").textContent = "Dita " + nf(info.t) + " vezes, em " + nf(info.s) + " das " + nf(D.n) + " pregações." +
+      (info.s > info.r.length ? " Abaixo, as " + info.r.length + " em que mais pesa." : "");
+    ol.textContent = "";
+    var taxas = info.r.map(function (p) { return p[1] / D.sermoes[p[0]].n * 1000; });
+    var max = Math.max.apply(null, taxas.concat([0.001]));
+    info.r.forEach(function (p, k) {
+      var s = D.sermoes[p[0]];
+      var dica = s.t + (s.p ? ", " + s.p : "") + ", " + dia(s.d) + ": " + taxas[k].toFixed(1).replace(".", ",") + " por mil palavras";
+      ol.append(linha(s.t, taxas[k] / max, nf(p[1]), noEscopo(p[0]), url(s, w), dica)[0]);
+    });
+  }
+
+  function termos(lista, s) {
+    var c = novo("div", { className: "termos" });
+    lista.forEach(function (par) {
+      var el = s ? novo("a", { href: url(s, par[0]), textContent: par[0], title: nf(par[1]) + " ocorrências nesta pregação. Toque para ler no contexto." })
+                 : novo("button", { type: "button", textContent: par[0], title: nf(par[1]) + " ocorrências. Toque para ver onde aparece." });
+      if (!s) el.addEventListener("click", function () { escolher(par[0]); $("palavra").scrollIntoView({ block: "center" }); });
+      c.append(el);
+    });
+    return c;
+  }
+  function distingue() {
+    var c = $("distingue"), mais = $("dist-mais");
+    c.textContent = "";
+    if (P.tipo === "todas") {
+      $("t-distingue").textContent = "O que distingue cada pregador";
+      $("n-distingue").textContent = "Palavras que o pregador diz muito e o acervo diz pouco. Costumam revelar os textos e as imagens que ele mais visita. Toque em uma delas para ver onde aparece.";
+      D.pregadores.forEach(function (p, i) {
+        var nome = novo("button", { type: "button", className: "ler", textContent: p.nome });
+        nome.addEventListener("click", function () { $("escopo").value = "p:" + i; mudar(); scrollTo(0, 0); });
+        c.append(novo("div", { className: "pal-item" }, [
+          novo("div", { className: "pal-dia", textContent: p.idx.length + " mensagens" }),
+          novo("div", {}, [nome, novo("div", { className: "quem", textContent: nf(p.total) + " palavras" })]),
+          termos(p.dist)
+        ]));
+      });
+      mais.hidden = true;
+      return;
+    }
+    var idx = P.tipo === "p" ? D.pregadores[P.i].idx.slice() : [P.i];
+    idx.sort(function (a, b) { return D.sermoes[b].d.localeCompare(D.sermoes[a].d); });
+    $("t-distingue").textContent = P.tipo === "p" ? "O que distingue cada pregação de " + D.pregadores[P.i].nome : "O que distingue esta pregação";
+    $("n-distingue").textContent = "Palavras que pesam nesta pregação e pouco aparecem nas outras. Costumam revelar o texto bíblico e a imagem central da mensagem. Toque em uma delas para lê-la no contexto.";
+    idx.slice(0, P.limite).forEach(function (i) {
+      var s = D.sermoes[i];
+      c.append(novo("div", { className: "pal-item" }, [
+        novo("div", { className: "pal-dia", textContent: dia(s.d) }),
+        novo("div", {}, [novo("a", { className: "ler", href: url(s), textContent: s.t }), novo("div", { className: "quem", textContent: (s.p || "Sem pregador identificado") + ", " + nf(s.n) + " palavras" })]),
+        termos(s.dist, s)
+      ]));
+    });
+    mais.hidden = idx.length <= P.limite;
+  }
+
+  function mudar() {
+    var v = $("escopo").value.split(":");
+    P.tipo = v[0]; P.i = v.length > 1 ? Number(v[1]) : -1; P.limite = 20;
+    P.palavra = listaP()[0][0];
+    nuvem(); ranking(); detalhe(); distingue();
+  }
+
+  function iniciar(dados) {
+    D = dados;
+    ORDEM = D.sermoes.map(function (s, i) { return i; }).sort(function (a, b) { return D.sermoes[b].d.localeCompare(D.sermoes[a].d); });
+    $("n-total").textContent = nf(D.totalPalavras);
+    $("n-vocab").textContent = nf(D.vocab);
+    $("n-preg").textContent = nf(D.n);
+    $("n-pregadores").textContent = nf(D.np);
+    $("n-horas").textContent = nf(D.horas);
+    var sel = $("escopo");
+    sel.append(novo("option", { value: "todas", textContent: "Todas as " + nf(D.n) + " pregações" }));
+    var g1 = novo("optgroup", { label: "Por pregador" });
+    D.pregadores.forEach(function (p, i) { g1.append(novo("option", { value: "p:" + i, textContent: p.nome + " (" + p.idx.length + " mensagens)" })); });
+    var g2 = novo("optgroup", { label: "Uma pregação" });
+    ORDEM.forEach(function (i) { var s = D.sermoes[i]; g2.append(novo("option", { value: "s:" + i, textContent: dia(s.d) + ", " + s.t + (s.p ? " (" + s.p + ")" : "") })); });
+    sel.append(g1, g2);
+    sel.addEventListener("change", mudar);
+    $("dist-mais").addEventListener("click", function () { P.limite += 20; distingue(); });
+    $("pal-carregando").hidden = true;
+    $("pal-numeros").hidden = false;
+    $("pal-corpo").hidden = false;
+    P.palavra = D.top[0][0];
+    nuvem(); ranking(); detalhe(); distingue();
+    if (document.fonts && document.fonts.ready) document.fonts.ready.then(nuvem);
+    var largura = 0, espera;
+    var refazer = function () { clearTimeout(espera); espera = setTimeout(function () { var w = $("nuvem").clientWidth; if (w && w !== largura) { largura = w; nuvem(); } }, 150); };
+    if (window.ResizeObserver) new ResizeObserver(refazer).observe($("nuvem")); else addEventListener("resize", refazer);
+  }
+
+  fetch(raiz.dataset.dados).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(iniciar)
+    .catch(function () { $("pal-carregando").textContent = "Não foi possível carregar as contagens agora. Recarregue a página para tentar de novo."; });
+})();
+</script>
+{{ end }}

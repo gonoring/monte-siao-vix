@@ -1,5 +1,5 @@
 ---
-title: Ambiente de Glória no Meio da Adversidade | Makários Casemiro
+title: Ambiente de Glória no Meio da Adversidade | Makários Laurett Casemiro
 date: '2020-01-27'
 draft: false
 tags:
@@ -9,9 +9,9 @@ tags:
 - ambiente
 - guerra
 pregadores:
-- Makários Casemiro
+- Makários Laurett Casemiro
 params:
-  pregador: Makários Casemiro
+  pregador: Makários Laurett Casemiro
   texto_biblico: 2Cr 1:3-5, 1Cr 25:1-6, Sl 144:1, Mt 5:8, Jo 4:23
   tema: Criar ambiente de adoração, oração e proclamação
   duracao: 00:49:59

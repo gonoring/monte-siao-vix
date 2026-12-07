@@ -1,5 +1,5 @@
 ---
-title: Makários Laurett | Derrame Vida Através da Palavra (Jn)
+title: Makários Laurett Casemiro | Derrame Vida Através da Palavra (Jn)
 date: '2025-06-30'
 draft: false
 tags:
@@ -14,20 +14,20 @@ tags:
 - derramar
 - palavra
 pregadores:
-- Makários Laurett
+- Makários Laurett Casemiro
 params:
-  pregador: Makários Laurett
+  pregador: Makários Laurett Casemiro
   texto_biblico: Jn 1:1-4, Jn 2:1-9, Sl 32:3, Jr 20:9, 1Co 9:16
   tema: 'Jonas como advertência contra o egoísmo espiritual: obedecer e derramar a palavra recebida'
   duracao: 00:41:49
   audio_url: https://anchor.fm/s/12885c40/podcast/play/104808732/https%3A%2F%2Fd3ctxlq1ktw2nl.cloudfront.net%2Fstaging%2F2025-5-30%2Fe3f43c18-af80-2300-272d-822f41837761.mp3
   prosa_em: '2026-08-13'
-summary: 'A partir do livro de Jonas, capítulo 1, e do salmo de arrependimento do capítulo 2, o pregador Makários Laurett retoma a história infantil conhecida de Jonas fugindo do chamado de pregar contra Nínive...'
+summary: 'A partir do livro de Jonas, capítulo 1, e do salmo de arrependimento do capítulo 2, o pregador Makários Laurett Casemiro retoma a história infantil conhecida de Jonas fugindo do chamado de pregar contra Nínive...'
 ---
 
 ## Resumo
 
-A partir do livro de Jonas, capítulo 1, e do salmo de arrependimento do capítulo 2, o pregador Makários Laurett retoma a história infantil conhecida de Jonas fugindo do chamado de pregar contra Nínive, para extrair dela uma advertência contra o egoísmo espiritual. Observa que Jonas, mesmo como profeta em aliança com Deus, tenta se esquivar da palavra recebida por considerá-la dura demais, embarcando para Társis e adormecendo durante a tempestade que ameaça o navio, até ser lançado ao mar e engolido pelo peixe. Cita Salmos 32.3 e Jeremias 20.9 para descrever o efeito de calar uma palavra que Deus colocou dentro de alguém, comparando-a a um fogo que consome os ossos, e relaciona isso à experiência de Jonas no ventre do peixe, onde a oração de arrependimento antecede sua libertação e o cumprimento da missão em Nínive. A partir de 1 Coríntios 9.16, Paulo dizendo que anunciar o evangelho não é motivo de glória, mas obrigação, o pregador aplica a lição à congregação, insistindo que receber a palavra de Deus para si mesmo, sem derramá-la sobre os que sofrem ao redor, seja no trabalho, na família ou entre conhecidos angustiados, constitui uma forma de egoísmo espiritual. Encerra convocando os presentes a se identificarem com Jonas, abandonando a fuga e o comodismo, e a se comprometerem a anunciar a mensagem simples do evangelho antes da volta de Jesus.
+A partir do livro de Jonas, capítulo 1, e do salmo de arrependimento do capítulo 2, o pregador Makários Laurett Casemiro retoma a história infantil conhecida de Jonas fugindo do chamado de pregar contra Nínive, para extrair dela uma advertência contra o egoísmo espiritual. Observa que Jonas, mesmo como profeta em aliança com Deus, tenta se esquivar da palavra recebida por considerá-la dura demais, embarcando para Társis e adormecendo durante a tempestade que ameaça o navio, até ser lançado ao mar e engolido pelo peixe. Cita Salmos 32.3 e Jeremias 20.9 para descrever o efeito de calar uma palavra que Deus colocou dentro de alguém, comparando-a a um fogo que consome os ossos, e relaciona isso à experiência de Jonas no ventre do peixe, onde a oração de arrependimento antecede sua libertação e o cumprimento da missão em Nínive. A partir de 1 Coríntios 9.16, Paulo dizendo que anunciar o evangelho não é motivo de glória, mas obrigação, o pregador aplica a lição à congregação, insistindo que receber a palavra de Deus para si mesmo, sem derramá-la sobre os que sofrem ao redor, seja no trabalho, na família ou entre conhecidos angustiados, constitui uma forma de egoísmo espiritual. Encerra convocando os presentes a se identificarem com Jonas, abandonando a fuga e o comodismo, e a se comprometerem a anunciar a mensagem simples do evangelho antes da volta de Jesus.
 
 ## Trechos marcantes
 

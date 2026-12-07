@@ -355,6 +355,8 @@ mark.palavra-alvo { background: color-mix(in srgb, var(--accent) 30%, transparen
 .disc { max-width: 1120px; margin: 0 auto 72px; padding: 0 20px; }
 .disc h2 { font-size: 1.7rem; margin-bottom: 12px; }
 .disc-intro p, .disc-pdf p { max-width: 68ch; }
+.disc p { text-align: justify; hyphens: auto; -webkit-hyphens: auto; }
+.disc .disc-nota, .disc .disc-sub, .disc .rotulo { text-align: left; }
 .disc-nota { color: var(--muted); font-size: .9rem; }
 .disc-aviso { margin: 24px 0; padding: 14px 18px; border-left: 4px solid #c99a00; background: color-mix(in srgb, #c99a00 9%, transparent); border-radius: 0 4px 4px 0; }
 .disc-aviso strong { display: block; margin-bottom: 4px; color: var(--ink); }

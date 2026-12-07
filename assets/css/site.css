@@ -361,6 +361,9 @@ mark.palavra-alvo { background: color-mix(in srgb, var(--accent) 30%, transparen
 .disc-aviso { margin: 24px 0; padding: 14px 18px; border-left: 4px solid #c99a00; background: color-mix(in srgb, #c99a00 9%, transparent); border-radius: 0 4px 4px 0; }
 .disc-aviso strong { display: block; margin-bottom: 4px; color: var(--ink); }
 .disc-aviso p { margin: 0; font-size: .95rem; }
+.disc-app { margin: 28px 0 0; padding: 16px 18px; border: 1px solid var(--line); border-radius: 4px; }
+.disc-app strong { display: block; color: var(--ink); }
+.disc-app p { margin: 6px 0 12px; font-size: .95rem; }
 .disc-sobre { margin-top: 40px; padding-top: 18px; border-top: 1px solid var(--line); }
 .disc-legenda { display: flex; flex-wrap: wrap; gap: 6px 18px; margin: 14px 0; font-family: var(--mono); font-size: .78rem; color: var(--ink); }
 .disc-legenda li { padding: 4px 10px; background: var(--soft); border-radius: 4px; }

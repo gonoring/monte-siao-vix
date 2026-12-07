@@ -1,4 +1,13 @@
 {{ define "bodyclass" }}pg-disc{{ end }}
+{{ define "head" }}
+  <link rel="manifest" href="{{ "temperamentos/manifest.webmanifest" | relURL }}">
+  <meta name="theme-color" content="#2c3458">
+  <link rel="apple-touch-icon" href="{{ "temperamentos/icone-180.png" | relURL }}">
+  <meta name="apple-mobile-web-app-capable" content="yes">
+  <meta name="mobile-web-app-capable" content="yes">
+  <meta name="apple-mobile-web-app-title" content="Temperamentos">
+  <meta name="apple-mobile-web-app-status-bar-style" content="default">
+{{ end }}
 {{ define "main" }}
 {{- $aviso := "Este teste é um instrumento de autoconhecimento, pensado para o convívio nas células. Ele não é avaliação psicológica nem diagnóstico, e o resultado não deve ser usado para fins profissionais, como seleção, contratação, promoção ou aconselhamento clínico. Para uma investigação mais aprofundada da personalidade ou do comportamento, procure um psicólogo ou outro profissional habilitado." }}
 <header class="cab">
@@ -16,6 +25,11 @@
     <p class="disc-nota">As respostas ficam só neste aparelho.</p>
     <p class="disc-acoes"><button type="button" class="disc-btn" id="d-comecar">Começar</button>
       <button type="button" class="disc-btn disc-btn-sec" id="d-retomar" hidden>Continuar de onde parei</button></p>
+    <div class="disc-app" id="d-app" hidden>
+      <strong>Use como aplicativo</strong>
+      <p id="d-app-txt"></p>
+      <button type="button" class="disc-btn disc-btn-sec" id="d-instalar" hidden>Instalar o app</button>
+    </div>
   </section>
 
   <section class="disc-teste" id="d-teste" hidden>
@@ -367,6 +381,44 @@
   fetch(raiz.dataset.dados).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); })
     .then(iniciar)
     .catch(function () { $("d-intro").textContent = "Não foi possível carregar o teste agora. Recarregue a página para tentar de novo."; });
+})();
+</script>
+<script>
+/* App: registro do service worker (uso sem internet) e convite para instalar */
+(function () {
+  "use strict";
+  var JSPDF = "https://cdnjs.cloudflare.com/ajax/libs/jspdf/2.5.1/jspdf.umd.min.js";
+  if ("serviceWorker" in navigator) {
+    window.addEventListener("load", function () {
+      navigator.serviceWorker.register({{ "temperamentos/sw.js" | relURL }}, { scope: {{ "temperamentos/" | relURL }} })
+        .then(function () { return navigator.serviceWorker.ready; })
+        .then(function (reg) {
+          var urls = performance.getEntriesByType("resource").map(function (r) { return r.name; }).filter(function (u) { return /^https?:/.test(u); });
+          urls.push(JSPDF);
+          if (reg.active) reg.active.postMessage({ tipo: "guardar", urls: urls });
+        }).catch(function () {});
+    });
+  }
+  var caixa = document.getElementById("d-app"), txt = document.getElementById("d-app-txt"), botao = document.getElementById("d-instalar");
+  var instalado = window.matchMedia("(display-mode: standalone)").matches || window.navigator.standalone === true;
+  if (instalado) return;
+  var ios = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === "MacIntel" && navigator.maxTouchPoints > 1);
+  if (ios) {
+    txt.textContent = "No iPhone ou iPad, toque em Compartilhar e depois em Adicionar à Tela de Início. O teste ganha ícone próprio, abre em tela cheia e funciona sem internet.";
+    caixa.hidden = false;
+  }
+  var pedido = null;
+  window.addEventListener("beforeinstallprompt", function (e) {
+    e.preventDefault(); pedido = e;
+    txt.textContent = "Instale o teste no celular ou no computador: ele ganha ícone próprio, abre em tela cheia e funciona sem internet.";
+    botao.hidden = false; caixa.hidden = false;
+  });
+  botao.addEventListener("click", function () {
+    if (!pedido) return;
+    pedido.prompt();
+    pedido.userChoice.then(function () { pedido = null; botao.hidden = true; });
+  });
+  window.addEventListener("appinstalled", function () { caixa.hidden = true; });
 })();
 </script>
 {{ end }}

@@ -234,8 +234,21 @@
     function espaco(h) { if (y + h > 297 - 22) { doc.addPage(); y = M; } }
     function texto(str, tam, estilo, cor, rec) {
       doc.setFont("helvetica", estilo || "normal"); doc.setFontSize(tam); doc.setTextColor.apply(doc, cor || TEXTO);
-      var alt = tam * 0.42;
-      doc.splitTextToSize(str, L - (rec || 0)).forEach(function (ln) { espaco(alt); doc.text(ln, M + (rec || 0), y + alt * 0.8); y += alt; });
+      var alt = tam * 0.42, larg = L - (rec || 0), linhas = doc.splitTextToSize(str, larg), corrido = tam < 10 && estilo !== "bold";
+      linhas.forEach(function (ln, k) {
+        espaco(alt);
+        if (corrido && k < linhas.length - 1) justificar(ln, M + (rec || 0), y + alt * 0.8, larg);
+        else doc.text(ln, M + (rec || 0), y + alt * 0.8);
+        y += alt;
+      });
+    }
+    /* texto justificado: distribui a sobra da linha entre as palavras; a última linha do parágrafo fica alinhada à esquerda */
+    function justificar(ln, x, yy, larg) {
+      var pal = ln.trim().split(/\s+/);
+      if (pal.length < 2) { doc.text(ln, x, yy); return; }
+      var soma = pal.reduce(function (a, p) { return a + doc.getTextWidth(p); }, 0), vao = (larg - soma) / (pal.length - 1);
+      if (vao > doc.getTextWidth(" ") * 4) { doc.text(ln, x, yy); return; }
+      pal.forEach(function (p) { doc.text(p, x, yy); x += doc.getTextWidth(p) + vao; });
     }
     function secao(s, cor) {
       espaco(12); y += 2.5;
@@ -302,7 +315,7 @@
     y += 2;
     texto("Importante", 9.5, "bold", TINTA, 5);
     doc.setFont("helvetica", "normal"); doc.setFontSize(9); doc.setTextColor.apply(doc, TEXTO);
-    avLinhas.forEach(function (ln) { doc.text(ln, M + 5, y + 3); y += 3.8; });
+    avLinhas.forEach(function (ln, k) { if (k < avLinhas.length - 1) justificar(ln, M + 5, y + 3, L - 10); else doc.text(ln, M + 5, y + 3); y += 3.8; });
     y += 3;
 
     var info = DADOS.combinacoes[res.comb];

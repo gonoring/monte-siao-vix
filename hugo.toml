@@ -24,6 +24,7 @@ pagination.pagerSize = 20
 
 [params]
   env = "production"
+  contadorTemperamentos = "https://contador-production-d79e1608.up.railway.app"  # endereço do contador do teste (Railway); vazio desliga
   title = "Monte Sião Grande Vitória — Pregações em texto"
   description = "Acervo de transcrições das pregações da Igreja Monte Sião Grande Vitória. Texto, resumo e trechos marcantes de cada mensagem."
   author = ["Igreja Monte Sião Grande Vitória"]

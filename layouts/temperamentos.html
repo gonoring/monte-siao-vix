@@ -15,14 +15,15 @@
   <p>Estilos de personalidade são a linguagem do comportamento observável.</p>
 </header>
 
-<div class="disc" id="disc" data-dados="{{ "dados/disc.json" | relURL }}">
+<div class="disc" id="disc" data-dados="{{ "dados/disc.json" | relURL }}" data-contador="{{ site.Params.contadorTemperamentos }}">
 
   <section class="disc-intro" id="d-intro">
     <h2>Quadro de estilos de personalidade para células</h2>
     <p id="d-instr"></p>
     <ul class="disc-legenda" id="d-legenda"></ul>
     <aside class="disc-aviso" role="note"><strong>Importante</strong><p>{{ $aviso }}</p></aside>
-    <p class="disc-nota">As respostas ficam só neste aparelho.</p>
+    <p class="disc-nota">As respostas ficam só neste aparelho. Ao concluir, o site envia apenas um código aleatório, usado para contar quantas pessoas fizeram o teste, sem as respostas, o nome ou o resultado.</p>
+    <p class="disc-nota" id="d-total" hidden></p>
     <p class="disc-acoes"><button type="button" class="disc-btn" id="d-comecar">Começar</button>
       <button type="button" class="disc-btn disc-btn-sec" id="d-retomar" hidden>Continuar de onde parei</button></p>
     <div class="disc-app" id="d-app" hidden>
@@ -95,6 +96,42 @@
   function completa(r) { return r.slice().sort().join() === "1,2,3,4"; }
   function marcadas(r) { return r.filter(function (v) { return v > 0; }).length; }
   function mostrar(qual) { ["d-intro", "d-teste", "d-res"].forEach(function (id) { $(id).hidden = id !== qual; }); }
+
+  /* ---------- Contador de participantes ----------
+     Envia só um identificador aleatório, para cada aparelho contar uma vez. Sem internet,
+     a conclusão fica pendente e segue na próxima abertura. Falha aqui nunca afeta o teste. */
+  var CONTADOR = raiz.dataset.contador, CHAVE_CONT = "disc-contador-v1", enviando = false;
+  function contLer() { try { return JSON.parse(localStorage.getItem(CHAVE_CONT) || "null"); } catch (e) { return null; } }
+  function contGuardar(c) { try { localStorage.setItem(CHAVE_CONT, JSON.stringify(c)); return true; } catch (e) { return false; } }
+  function mostrarTotal(d) {
+    if (!d || !(d.total > 0)) return;
+    $("d-total").textContent = d.total === 1 ? "1 pessoa já concluiu este teste." : d.total.toLocaleString("pt-BR") + " pessoas já concluíram este teste.";
+    $("d-total").hidden = false;
+  }
+  function pedir(rota, opcoes) {
+    return fetch(CONTADOR + rota, opcoes).then(function (r) { if (!r.ok) throw new Error(r.status); return r.json(); }).then(mostrarTotal);
+  }
+  function contEnviar() {
+    var c = contLer();
+    if (!CONTADOR || enviando || !c || c.ok) return;
+    enviando = true;
+    pedir("/concluido", { method: "POST", body: c.id, keepalive: true })
+      .then(function () { contGuardar({ id: c.id, ok: true }); }).catch(function () {})
+      .then(function () { enviando = false; });
+  }
+  function contar() {
+    if (!CONTADOR) return;
+    if (!contLer()) {
+      var id = Array.from(crypto.getRandomValues(new Uint8Array(16)), function (b) { return ("0" + b.toString(16)).slice(-2); }).join("");
+      if (!contGuardar({ id: id, ok: false })) return;
+    }
+    contEnviar();
+  }
+  if (CONTADOR) {
+    pedir("/total").catch(function () {});
+    contEnviar();
+    window.addEventListener("online", contEnviar);
+  }
 
   /* ---------- Quadro ---------- */
   function pergunta() {
@@ -223,6 +260,7 @@
     var res = { t: t, alto: alto, principal: principal, comb: comb };
     conteudo(res);
     mostrar("d-res");
+    contar();
     $("d-estilo").focus({ preventScroll: true });
     raiz.scrollIntoView({ block: "start" });
     return res;
